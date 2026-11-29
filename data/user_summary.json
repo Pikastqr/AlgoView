@@ -2,9 +2,9 @@
   "user_id": "Pikapurin",
   "user_rating": 793,
   "profile_url": "https://atcoder.jp/users/Pikapurin",
-  "updated_at": "2026-11-28T15:59:39.030029+00:00",
-  "total_ac_count": 357,
-  "analyzed_ac_count": 357,
+  "updated_at": "2026-11-29T03:31:37.818908+00:00",
+  "total_ac_count": 358,
+  "analyzed_ac_count": 358,
   "latest_submission_epoch": 1795873323,
   "all_ac_ids": [
     "APG4bPython_a",
@@ -73,6 +73,7 @@
     "abc386_b",
     "abc387_a",
     "abc387_b",
+    "abc388_a",
     "abc388_b",
     "abc389_a",
     "abc389_b",
@@ -365,16 +366,16 @@
     "typical90_f",
     "typical90_j"
   ],
-  "recent_trend_badge": "直近トレンド：実装・構築（IMP）・ひらめき・考察（INS）",
+  "recent_trend_badge": "直近トレンド：実装・構築（IMP）・動的計画法（DP）",
   "focus_parameters": [
     "IMP",
-    "INS"
+    "DP"
   ],
   "weekly_stats": {
-    "this_week_ac": 6,
-    "this_week_points": 1263,
+    "this_week_ac": 7,
+    "this_week_points": 357,
     "last_week_points": 2961,
-    "points_diff_vs_last_week": -1698,
+    "points_diff_vs_last_week": -2604,
     "streak_days": 1,
     "weekly_history": [
       {
@@ -434,8 +435,8 @@
       {
         "week_label": "11/23〜",
         "start_date": "2026-11-23",
-        "ac_count": 6,
-        "points": 1263
+        "ac_count": 7,
+        "points": 357
       }
     ]
   },
@@ -1278,11 +1279,65 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc101_a",
-      "contest_id": "abc107",
-      "title": "C. Candles",
-      "difficulty": 947,
-      "url": "https://atcoder.jp/contests/abc107/tasks/arc101_a",
+      "problem_id": "arc132_a",
+      "contest_id": "arc132",
+      "title": "A. Permutation Grid",
+      "difficulty": 350,
+      "url": "https://atcoder.jp/contests/arc132/tasks/arc132_a",
+      "weights": {
+        "IMP": 32,
+        "DS": 12,
+        "GRP": 8,
+        "DP": 8,
+        "MTH": 8,
+        "INS": 16,
+        "OPT": 16
+      },
+      "tags": [
+        {
+          "param": "IMP",
+          "arrows": "↑↑"
+        },
+        {
+          "param": "INS",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "実装・構築とひらめき・考察の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc214_b",
+      "contest_id": "arc214",
+      "title": "B. Missing Number in Graph",
+      "difficulty": 1451,
+      "url": "https://atcoder.jp/contests/arc214/tasks/arc214_b",
+      "weights": {
+        "IMP": 11,
+        "DS": 11,
+        "GRP": 34,
+        "DP": 7,
+        "MTH": 7,
+        "INS": 15,
+        "OPT": 15
+      },
+      "tags": [
+        {
+          "param": "GRP",
+          "arrows": "↑↑"
+        },
+        {
+          "param": "INS",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "グラフ・木とひらめき・考察の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "agc058_a",
+      "contest_id": "agc058",
+      "title": "A. Make it Zigzag",
+      "difficulty": 1134,
+      "url": "https://atcoder.jp/contests/agc058/tasks/agc058_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1305,85 +1360,31 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc007_1",
-      "contest_id": "arc007",
-      "title": "A. 帰ってきた器物損壊！高橋君",
-      "difficulty": 200,
-      "url": "https://atcoder.jp/contests/arc007/tasks/arc007_1",
+      "problem_id": "arc193_a",
+      "contest_id": "arc193",
+      "title": "A. Complement Interval Graph",
+      "difficulty": 1234,
+      "url": "https://atcoder.jp/contests/arc193/tasks/arc193_a",
       "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
+        "IMP": 11,
+        "DS": 11,
+        "GRP": 34,
+        "DP": 7,
+        "MTH": 7,
+        "INS": 15,
+        "OPT": 15
       },
       "tags": [
         {
-          "param": "INS",
-          "arrows": "↑"
+          "param": "GRP",
+          "arrows": "↑↑"
         },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc157_e",
-      "contest_id": "abc157",
-      "title": "E. Simple String Queries",
-      "difficulty": 1443,
-      "url": "https://atcoder.jp/contests/abc157/tasks/abc157_e",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
         {
           "param": "INS",
           "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
         }
       ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc056_a",
-      "contest_id": "arc056",
-      "title": "A. みんなでワイワイみかん",
-      "difficulty": 580,
-      "url": "https://atcoder.jp/contests/arc056/tasks/arc056_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+      "one_line_summary": "グラフ・木とひらめき・考察の総合力が試されるステップアップ良問！"
     },
     {
       "problem_id": "abc032_c",
@@ -1413,11 +1414,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc447_d",
-      "contest_id": "abc447",
-      "title": "D. Take ABC 2",
-      "difficulty": 430,
-      "url": "https://atcoder.jp/contests/abc447/tasks/abc447_d",
+      "problem_id": "arc079_b",
+      "contest_id": "abc068",
+      "title": "D. Decrease (Contestant ver.)",
+      "difficulty": 1545,
+      "url": "https://atcoder.jp/contests/abc068/tasks/arc079_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1440,11 +1441,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc036_a",
-      "contest_id": "arc036",
-      "title": "A. ぐっすり",
-      "difficulty": 277,
-      "url": "https://atcoder.jp/contests/arc036/tasks/arc036_a",
+      "problem_id": "agc005_a",
+      "contest_id": "agc005",
+      "title": "A. STring",
+      "difficulty": 1054,
+      "url": "https://atcoder.jp/contests/agc005/tasks/agc005_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1494,11 +1495,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc174_d",
-      "contest_id": "arc174",
-      "title": "D. Digit vs Square Root",
-      "difficulty": 1592,
-      "url": "https://atcoder.jp/contests/arc174/tasks/arc174_d",
+      "problem_id": "arc063_b",
+      "contest_id": "abc047",
+      "title": "D. An Invisible Hand",
+      "difficulty": 1376,
+      "url": "https://atcoder.jp/contests/abc047/tasks/arc063_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1521,11 +1522,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc098_b",
+      "problem_id": "arc098_a",
       "contest_id": "abc098",
-      "title": "D. Xor Sum 2",
-      "difficulty": 1404,
-      "url": "https://atcoder.jp/contests/abc098/tasks/arc098_b",
+      "title": "C. Attention",
+      "difficulty": 635,
+      "url": "https://atcoder.jp/contests/abc098/tasks/arc098_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1548,11 +1549,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc186_d",
-      "contest_id": "abc186",
-      "title": "D. Sum of difference",
-      "difficulty": 436,
-      "url": "https://atcoder.jp/contests/abc186/tasks/abc186_d",
+      "problem_id": "abc148_e",
+      "contest_id": "abc148",
+      "title": "E. Double Factorial",
+      "difficulty": 818,
+      "url": "https://atcoder.jp/contests/abc148/tasks/abc148_e",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1575,11 +1576,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc025_2",
-      "contest_id": "arc025",
-      "title": "B. チョコレート",
-      "difficulty": 1369,
-      "url": "https://atcoder.jp/contests/arc025/tasks/arc025_2",
+      "problem_id": "abc033_b",
+      "contest_id": "abc033",
+      "title": "B. 町の合併",
+      "difficulty": 296,
+      "url": "https://atcoder.jp/contests/abc033/tasks/abc033_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1602,11 +1603,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc029_1",
-      "contest_id": "arc029",
-      "title": "A. 高橋君とお肉",
-      "difficulty": 549,
-      "url": "https://atcoder.jp/contests/arc029/tasks/arc029_1",
+      "problem_id": "arc146_b",
+      "contest_id": "arc146",
+      "title": "B. Plus and AND",
+      "difficulty": 1335,
+      "url": "https://atcoder.jp/contests/arc146/tasks/arc146_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1629,11 +1630,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc166_a",
-      "contest_id": "arc166",
-      "title": "A. Replace C or Swap AB",
-      "difficulty": 1126,
-      "url": "https://atcoder.jp/contests/arc166/tasks/arc166_a",
+      "problem_id": "arc037_b",
+      "contest_id": "arc037",
+      "title": "B. バウムテスト",
+      "difficulty": 1109,
+      "url": "https://atcoder.jp/contests/arc037/tasks/arc037_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1656,11 +1657,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc196_a",
-      "contest_id": "arc196",
-      "title": "A. Adjacent Delete",
-      "difficulty": 1569,
-      "url": "https://atcoder.jp/contests/arc196/tasks/arc196_a",
+      "problem_id": "arc208_a",
+      "contest_id": "arc208",
+      "title": "A. Bitwise OR Game",
+      "difficulty": 1394,
+      "url": "https://atcoder.jp/contests/arc208/tasks/arc208_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1683,11 +1684,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc093_a",
-      "contest_id": "abc092",
-      "title": "C. Traveling Plan",
-      "difficulty": 577,
-      "url": "https://atcoder.jp/contests/abc092/tasks/arc093_a",
+      "problem_id": "arc158_b",
+      "contest_id": "arc158",
+      "title": "B. Sum-Product Ratio",
+      "difficulty": 1446,
+      "url": "https://atcoder.jp/contests/arc158/tasks/arc158_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1710,11 +1711,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc086_b",
-      "contest_id": "abc081",
-      "title": "D. Non-decreasing",
-      "difficulty": 1567,
-      "url": "https://atcoder.jp/contests/abc081/tasks/arc086_b",
+      "problem_id": "arc224_d",
+      "contest_id": "arc224",
+      "title": "D. Angst for All Pairs",
+      "difficulty": 1573,
+      "url": "https://atcoder.jp/contests/arc224/tasks/arc224_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1737,11 +1738,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc107_c",
+      "problem_id": "arc107_b",
       "contest_id": "arc107",
-      "title": "C. Shuffle Permutation",
-      "difficulty": 1223,
-      "url": "https://atcoder.jp/contests/arc107/tasks/arc107_c",
+      "title": "B. Quadruple",
+      "difficulty": 633,
+      "url": "https://atcoder.jp/contests/arc107/tasks/arc107_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1791,11 +1792,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc083_a",
-      "contest_id": "abc074",
-      "title": "C. Sugar Water",
-      "difficulty": 1255,
-      "url": "https://atcoder.jp/contests/abc074/tasks/arc083_a",
+      "problem_id": "arc082_a",
+      "contest_id": "abc072",
+      "title": "C. Together",
+      "difficulty": 407,
+      "url": "https://atcoder.jp/contests/abc072/tasks/arc082_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1818,11 +1819,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc480_b",
-      "contest_id": "abc480",
-      "title": "B. Invalid Vote",
-      "difficulty": 201,
-      "url": "https://atcoder.jp/contests/abc480/tasks/abc480_b",
+      "problem_id": "abc172_d",
+      "contest_id": "abc172",
+      "title": "D. Sum of Divisors",
+      "difficulty": 963,
+      "url": "https://atcoder.jp/contests/abc172/tasks/abc172_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1845,11 +1846,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc080_a",
-      "contest_id": "abc069",
-      "title": "C. 4-adjacent",
-      "difficulty": 578,
-      "url": "https://atcoder.jp/contests/abc069/tasks/arc080_a",
+      "problem_id": "arc111_a",
+      "contest_id": "arc111",
+      "title": "A. Simple Math 2",
+      "difficulty": 1146,
+      "url": "https://atcoder.jp/contests/arc111/tasks/arc111_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1872,11 +1873,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc145_d",
-      "contest_id": "abc145",
-      "title": "D. Knight",
-      "difficulty": 1009,
-      "url": "https://atcoder.jp/contests/abc145/tasks/abc145_d",
+      "problem_id": "abc134_d",
+      "contest_id": "abc134",
+      "title": "D. Preparing Boxes",
+      "difficulty": 926,
+      "url": "https://atcoder.jp/contests/abc134/tasks/abc134_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1899,11 +1900,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc150_c",
-      "contest_id": "abc150",
-      "title": "C. Count Order",
-      "difficulty": 422,
-      "url": "https://atcoder.jp/contests/abc150/tasks/abc150_c",
+      "problem_id": "arc106_b",
+      "contest_id": "arc106",
+      "title": "B. Values",
+      "difficulty": 732,
+      "url": "https://atcoder.jp/contests/arc106/tasks/arc106_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1926,11 +1927,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc461_e",
-      "contest_id": "abc461",
-      "title": "E. E-liter",
-      "difficulty": 1431,
-      "url": "https://atcoder.jp/contests/abc461/tasks/abc461_e",
+      "problem_id": "abc469_c",
+      "contest_id": "abc469",
+      "title": "C. Cantrip",
+      "difficulty": 475,
+      "url": "https://atcoder.jp/contests/abc469/tasks/abc469_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1953,11 +1954,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc163_d",
-      "contest_id": "abc163",
-      "title": "D. Sum of Large Numbers",
-      "difficulty": 960,
-      "url": "https://atcoder.jp/contests/abc163/tasks/abc163_d",
+      "problem_id": "arc106_c",
+      "contest_id": "arc106",
+      "title": "C. Solutions",
+      "difficulty": 1225,
+      "url": "https://atcoder.jp/contests/arc106/tasks/arc106_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -1980,11 +1981,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc190_f",
-      "contest_id": "abc190",
-      "title": "F. Shift and Inversions",
-      "difficulty": 1321,
-      "url": "https://atcoder.jp/contests/abc190/tasks/abc190_f",
+      "problem_id": "arc045_a",
+      "contest_id": "arc045",
+      "title": "A. スペース高橋君",
+      "difficulty": 256,
+      "url": "https://atcoder.jp/contests/arc045/tasks/arc045_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -2007,11 +2008,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc163_c",
-      "contest_id": "abc163",
-      "title": "C. management",
-      "difficulty": 201,
-      "url": "https://atcoder.jp/contests/abc163/tasks/abc163_c",
+      "problem_id": "abc164_d",
+      "contest_id": "abc164",
+      "title": "D. Multiple of 2019",
+      "difficulty": 1232,
+      "url": "https://atcoder.jp/contests/abc164/tasks/abc164_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -2034,38 +2035,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc192_a",
-      "contest_id": "arc192",
-      "title": "A. ARC Arc",
-      "difficulty": 1387,
-      "url": "https://atcoder.jp/contests/arc192/tasks/arc192_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc044_a",
-      "contest_id": "arc044",
-      "title": "A. 素数判定",
-      "difficulty": 560,
-      "url": "https://atcoder.jp/contests/arc044/tasks/arc044_a",
+      "problem_id": "arc191_b",
+      "contest_id": "arc191",
+      "title": "B. XOR = MOD",
+      "difficulty": 1111,
+      "url": "https://atcoder.jp/contests/arc191/tasks/arc191_b",
       "weights": {
         "IMP": 11,
         "DS": 11,
@@ -2088,497 +2062,11 @@
       "one_line_summary": "数学・数え上げとひらめき・考察の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc143_b",
-      "contest_id": "arc143",
-      "title": "B. Counting Grids",
-      "difficulty": 1433,
-      "url": "https://atcoder.jp/contests/arc143/tasks/arc143_b",
-      "weights": {
-        "IMP": 32,
-        "DS": 12,
-        "GRP": 8,
-        "DP": 8,
-        "MTH": 8,
-        "INS": 16,
-        "OPT": 16
-      },
-      "tags": [
-        {
-          "param": "IMP",
-          "arrows": "↑↑"
-        },
-        {
-          "param": "INS",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "実装・構築とひらめき・考察の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc226_b",
-      "contest_id": "arc226",
-      "title": "B. Bin-ary Packing",
-      "difficulty": 1207,
-      "url": "https://atcoder.jp/contests/arc226/tasks/arc226_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc034_3",
-      "contest_id": "arc034",
-      "title": "C. 約数かつ倍数",
-      "difficulty": 1584,
-      "url": "https://atcoder.jp/contests/arc034/tasks/arc034_3",
-      "weights": {
-        "IMP": 11,
-        "DS": 11,
-        "GRP": 7,
-        "DP": 7,
-        "MTH": 34,
-        "INS": 15,
-        "OPT": 15
-      },
-      "tags": [
-        {
-          "param": "MTH",
-          "arrows": "↑↑"
-        },
-        {
-          "param": "INS",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "数学・数え上げとひらめき・考察の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc163_a",
-      "contest_id": "arc163",
-      "title": "A. Divide String",
-      "difficulty": 374,
-      "url": "https://atcoder.jp/contests/arc163/tasks/arc163_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc164_c",
-      "contest_id": "arc164",
-      "title": "C. Reversible Card Game",
-      "difficulty": 1199,
-      "url": "https://atcoder.jp/contests/arc164/tasks/arc164_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc078_b",
-      "contest_id": "abc067",
-      "title": "D. Fennec VS. Snuke",
-      "difficulty": 1431,
-      "url": "https://atcoder.jp/contests/abc067/tasks/arc078_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc155_a",
-      "contest_id": "arc155",
-      "title": "A. ST and TS  Palindrome",
-      "difficulty": 1548,
-      "url": "https://atcoder.jp/contests/arc155/tasks/arc155_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc063_b",
-      "contest_id": "abc047",
-      "title": "D. An Invisible Hand",
-      "difficulty": 1376,
-      "url": "https://atcoder.jp/contests/abc047/tasks/arc063_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc167_b",
-      "contest_id": "arc167",
-      "title": "B. Product of Divisors",
-      "difficulty": 1292,
-      "url": "https://atcoder.jp/contests/arc167/tasks/arc167_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc121_d",
-      "contest_id": "abc121",
-      "title": "D. XOR World",
-      "difficulty": 1164,
-      "url": "https://atcoder.jp/contests/abc121/tasks/abc121_d",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc169_b",
-      "contest_id": "abc169",
-      "title": "B. Multiplication 2",
-      "difficulty": 352,
-      "url": "https://atcoder.jp/contests/abc169/tasks/abc169_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc197_c",
-      "contest_id": "arc197",
-      "title": "C. Removal of Multiples",
-      "difficulty": 1505,
-      "url": "https://atcoder.jp/contests/arc197/tasks/arc197_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc135_a",
-      "contest_id": "arc135",
-      "title": "A. Floor, Ceil - Decomposition",
-      "difficulty": 634,
-      "url": "https://atcoder.jp/contests/arc135/tasks/arc135_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc015_4",
-      "contest_id": "abc015",
-      "title": "D. 高橋くんの苦悩",
-      "difficulty": 1388,
-      "url": "https://atcoder.jp/contests/abc015/tasks/abc015_4",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "agc011_a",
-      "contest_id": "agc011",
-      "title": "A. Airport Bus",
-      "difficulty": 827,
-      "url": "https://atcoder.jp/contests/agc011/tasks/agc011_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc089_d",
-      "contest_id": "abc089",
-      "title": "D. Practical Skill Test",
-      "difficulty": 1220,
-      "url": "https://atcoder.jp/contests/abc089/tasks/abc089_d",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc172_a",
-      "contest_id": "arc172",
-      "title": "A. Chocolate",
-      "difficulty": 851,
-      "url": "https://atcoder.jp/contests/arc172/tasks/arc172_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc031_b",
-      "contest_id": "abc031",
-      "title": "B. 運動管理",
-      "difficulty": 238,
-      "url": "https://atcoder.jp/contests/abc031/tasks/abc031_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc002_3",
-      "contest_id": "arc002",
-      "title": "C. コマンド入力",
-      "difficulty": 1164,
-      "url": "https://atcoder.jp/contests/arc002/tasks/arc002_3",
+      "problem_id": "abc172_c",
+      "contest_id": "abc172",
+      "title": "C. Tsundoku",
+      "difficulty": 930,
+      "url": "https://atcoder.jp/contests/abc172/tasks/abc172_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -2628,6 +2116,519 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
+      "problem_id": "abc195_b",
+      "contest_id": "abc195",
+      "title": "B. Many Oranges",
+      "difficulty": 483,
+      "url": "https://atcoder.jp/contests/abc195/tasks/abc195_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc087_b",
+      "contest_id": "abc082",
+      "title": "D. FT Robot",
+      "difficulty": 1508,
+      "url": "https://atcoder.jp/contests/abc082/tasks/arc087_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc197_b",
+      "contest_id": "arc197",
+      "title": "B. Greater Than Average",
+      "difficulty": 1100,
+      "url": "https://atcoder.jp/contests/arc197/tasks/arc197_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc176_d",
+      "contest_id": "abc176",
+      "title": "D. Wizard in Maze",
+      "difficulty": 1248,
+      "url": "https://atcoder.jp/contests/abc176/tasks/abc176_d",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc121_d",
+      "contest_id": "abc121",
+      "title": "D. XOR World",
+      "difficulty": 1164,
+      "url": "https://atcoder.jp/contests/abc121/tasks/abc121_d",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc468_c",
+      "contest_id": "abc468",
+      "title": "C. Between P and Q",
+      "difficulty": 298,
+      "url": "https://atcoder.jp/contests/abc468/tasks/abc468_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc063_a",
+      "contest_id": "abc047",
+      "title": "C. 1D Reversi",
+      "difficulty": 755,
+      "url": "https://atcoder.jp/contests/abc047/tasks/arc063_a",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc006_3",
+      "contest_id": "arc006",
+      "title": "C. 積み重ね",
+      "difficulty": 1042,
+      "url": "https://atcoder.jp/contests/arc006/tasks/arc006_3",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc142_b",
+      "contest_id": "arc142",
+      "title": "B. Unbalanced Squares",
+      "difficulty": 692,
+      "url": "https://atcoder.jp/contests/arc142/tasks/arc142_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc169_c",
+      "contest_id": "abc169",
+      "title": "C. Multiplication 3",
+      "difficulty": 597,
+      "url": "https://atcoder.jp/contests/abc169/tasks/abc169_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc111_b",
+      "contest_id": "arc111",
+      "title": "B. Reversible Cards",
+      "difficulty": 1334,
+      "url": "https://atcoder.jp/contests/arc111/tasks/arc111_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc134_c",
+      "contest_id": "arc134",
+      "title": "C. The Majority",
+      "difficulty": 1560,
+      "url": "https://atcoder.jp/contests/arc134/tasks/arc134_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc015_4",
+      "contest_id": "abc015",
+      "title": "D. 高橋くんの苦悩",
+      "difficulty": 1388,
+      "url": "https://atcoder.jp/contests/abc015/tasks/abc015_4",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc028_1",
+      "contest_id": "arc028",
+      "title": "A. 小石を取るゲーム",
+      "difficulty": 244,
+      "url": "https://atcoder.jp/contests/arc028/tasks/arc028_1",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc089_d",
+      "contest_id": "abc089",
+      "title": "D. Practical Skill Test",
+      "difficulty": 1220,
+      "url": "https://atcoder.jp/contests/abc089/tasks/abc089_d",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "agc015_b",
+      "contest_id": "agc015",
+      "title": "B. Evilator",
+      "difficulty": 665,
+      "url": "https://atcoder.jp/contests/agc015/tasks/agc015_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc031_b",
+      "contest_id": "abc031",
+      "title": "B. 運動管理",
+      "difficulty": 238,
+      "url": "https://atcoder.jp/contests/abc031/tasks/abc031_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc078_a",
+      "contest_id": "abc067",
+      "title": "C. Splitting Pile",
+      "difficulty": 710,
+      "url": "https://atcoder.jp/contests/abc067/tasks/arc078_a",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc224_a",
+      "contest_id": "arc224",
+      "title": "A. Attach 00",
+      "difficulty": 213,
+      "url": "https://atcoder.jp/contests/arc224/tasks/arc224_a",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
       "problem_id": "abc075_c",
       "contest_id": "abc075",
       "title": "C. Bridge",
@@ -2655,11 +2656,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc184_d",
-      "contest_id": "abc184",
-      "title": "D. increment of coins",
-      "difficulty": 1276,
-      "url": "https://atcoder.jp/contests/abc184/tasks/abc184_d",
+      "problem_id": "arc194_a",
+      "contest_id": "arc194",
+      "title": "A. Operations on a Stack",
+      "difficulty": 871,
+      "url": "https://atcoder.jp/contests/arc194/tasks/arc194_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -2682,11 +2683,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc005_3",
-      "contest_id": "arc005",
-      "title": "C. 器物損壊！高橋君",
-      "difficulty": 1503,
-      "url": "https://atcoder.jp/contests/arc005/tasks/arc005_3",
+      "problem_id": "agc024_c",
+      "contest_id": "agc024",
+      "title": "C. Sequence Growing Easy",
+      "difficulty": 1279,
+      "url": "https://atcoder.jp/contests/agc024/tasks/agc024_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -2763,11 +2764,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc140_a",
-      "contest_id": "arc140",
-      "title": "A. Right String",
-      "difficulty": 951,
-      "url": "https://atcoder.jp/contests/arc140/tasks/arc140_a",
+      "problem_id": "arc069_b",
+      "contest_id": "abc055",
+      "title": "D. Menagerie",
+      "difficulty": 1344,
+      "url": "https://atcoder.jp/contests/abc055/tasks/arc069_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -2817,11 +2818,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc036_a",
-      "contest_id": "agc036",
-      "title": "A. Triangle",
-      "difficulty": 939,
-      "url": "https://atcoder.jp/contests/agc036/tasks/agc036_a",
+      "problem_id": "abc157_c",
+      "contest_id": "abc157",
+      "title": "C. Guess The Number",
+      "difficulty": 456,
+      "url": "https://atcoder.jp/contests/abc157/tasks/abc157_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -2871,11 +2872,38 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc218_a",
-      "contest_id": "arc218",
-      "title": "A. Many Sets",
-      "difficulty": 912,
-      "url": "https://atcoder.jp/contests/arc218/tasks/arc218_a",
+      "problem_id": "arc080_b",
+      "contest_id": "abc069",
+      "title": "D. Grid Coloring",
+      "difficulty": 852,
+      "url": "https://atcoder.jp/contests/abc069/tasks/arc080_b",
+      "weights": {
+        "IMP": 32,
+        "DS": 12,
+        "GRP": 8,
+        "DP": 8,
+        "MTH": 8,
+        "INS": 16,
+        "OPT": 16
+      },
+      "tags": [
+        {
+          "param": "IMP",
+          "arrows": "↑↑"
+        },
+        {
+          "param": "INS",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "実装・構築とひらめき・考察の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc184_e",
+      "contest_id": "abc184",
+      "title": "E. Third Avenue",
+      "difficulty": 1418,
+      "url": "https://atcoder.jp/contests/abc184/tasks/abc184_e",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -2898,11 +2926,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc124_d",
-      "contest_id": "abc124",
-      "title": "D. Handstand",
-      "difficulty": 1138,
-      "url": "https://atcoder.jp/contests/abc124/tasks/abc124_d",
+      "problem_id": "arc164_b",
+      "contest_id": "arc164",
+      "title": "B. Switching Travel",
+      "difficulty": 1189,
+      "url": "https://atcoder.jp/contests/arc164/tasks/arc164_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -2925,11 +2953,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc126_a",
-      "contest_id": "arc126",
-      "title": "A. Make 10",
-      "difficulty": 465,
-      "url": "https://atcoder.jp/contests/arc126/tasks/arc126_a",
+      "problem_id": "arc100_a",
+      "contest_id": "abc102",
+      "title": "C. Linear Approximation",
+      "difficulty": 1089,
+      "url": "https://atcoder.jp/contests/abc102/tasks/arc100_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -2952,11 +2980,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc148_e",
-      "contest_id": "abc148",
-      "title": "E. Double Factorial",
-      "difficulty": 818,
-      "url": "https://atcoder.jp/contests/abc148/tasks/abc148_e",
+      "problem_id": "arc165_b",
+      "contest_id": "arc165",
+      "title": "B. Sliding Window Sort 2",
+      "difficulty": 1364,
+      "url": "https://atcoder.jp/contests/arc165/tasks/arc165_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -2979,11 +3007,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc019_b",
-      "contest_id": "agc019",
-      "title": "B. Reverse and Compare",
-      "difficulty": 1357,
-      "url": "https://atcoder.jp/contests/agc019/tasks/agc019_b",
+      "problem_id": "arc133_b",
+      "contest_id": "arc133",
+      "title": "B. Dividing Subsequence",
+      "difficulty": 1317,
+      "url": "https://atcoder.jp/contests/arc133/tasks/arc133_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3006,11 +3034,119 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc190_a",
-      "contest_id": "arc190",
-      "title": "A. Inside or Outside",
-      "difficulty": 1381,
-      "url": "https://atcoder.jp/contests/arc190/tasks/arc190_a",
+      "problem_id": "arc062_a",
+      "contest_id": "abc046",
+      "title": "C. AtCoDeer and Election Report",
+      "difficulty": 1346,
+      "url": "https://atcoder.jp/contests/abc046/tasks/arc062_a",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "agc041_a",
+      "contest_id": "agc041",
+      "title": "A. Table Tennis Training",
+      "difficulty": 272,
+      "url": "https://atcoder.jp/contests/agc041/tasks/agc041_a",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc470_d",
+      "contest_id": "abc470",
+      "title": "D. Inverse and Swap",
+      "difficulty": 777,
+      "url": "https://atcoder.jp/contests/abc470/tasks/abc470_d",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc039_a",
+      "contest_id": "arc039",
+      "title": "A. A - B problem",
+      "difficulty": 494,
+      "url": "https://atcoder.jp/contests/arc039/tasks/arc039_a",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "agc002_a",
+      "contest_id": "agc002",
+      "title": "A. Range Product",
+      "difficulty": 225,
+      "url": "https://atcoder.jp/contests/agc002/tasks/agc002_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3060,141 +3196,6 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc209_a",
-      "contest_id": "arc209",
-      "title": "A. Bracket Game",
-      "difficulty": 1284,
-      "url": "https://atcoder.jp/contests/arc209/tasks/arc209_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc125_b",
-      "contest_id": "arc125",
-      "title": "B. Squares",
-      "difficulty": 1273,
-      "url": "https://atcoder.jp/contests/arc125/tasks/arc125_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc146_c",
-      "contest_id": "abc146",
-      "title": "C. Buy an Integer",
-      "difficulty": 741,
-      "url": "https://atcoder.jp/contests/abc146/tasks/abc146_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc063_a",
-      "contest_id": "abc047",
-      "title": "C. 1D Reversi",
-      "difficulty": 755,
-      "url": "https://atcoder.jp/contests/abc047/tasks/arc063_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc194_b",
-      "contest_id": "arc194",
-      "title": "B. Minimum Cost Sort",
-      "difficulty": 1048,
-      "url": "https://atcoder.jp/contests/arc194/tasks/arc194_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
       "problem_id": "abc058_b",
       "contest_id": "abc058",
       "title": "B. ∵∴∵",
@@ -3222,11 +3223,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc043_a",
-      "contest_id": "agc043",
-      "title": "A. Range Flip Find Route",
-      "difficulty": 934,
-      "url": "https://atcoder.jp/contests/agc043/tasks/agc043_a",
+      "problem_id": "arc145_b",
+      "contest_id": "arc145",
+      "title": "B. AB Game",
+      "difficulty": 767,
+      "url": "https://atcoder.jp/contests/arc145/tasks/arc145_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3303,114 +3304,6 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc134_a",
-      "contest_id": "arc134",
-      "title": "A. Bridge and Sheets",
-      "difficulty": 247,
-      "url": "https://atcoder.jp/contests/arc134/tasks/arc134_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc141_d",
-      "contest_id": "abc141",
-      "title": "D. Powerful Discount Tickets",
-      "difficulty": 823,
-      "url": "https://atcoder.jp/contests/abc141/tasks/abc141_d",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "agc048_a",
-      "contest_id": "agc048",
-      "title": "A. atcoder < S",
-      "difficulty": 1187,
-      "url": "https://atcoder.jp/contests/agc048/tasks/agc048_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc183_a",
-      "contest_id": "arc183",
-      "title": "A. Median of Good Sequences",
-      "difficulty": 539,
-      "url": "https://atcoder.jp/contests/arc183/tasks/arc183_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
       "problem_id": "arc042_b",
       "contest_id": "arc042",
       "title": "B. アリの高橋くん",
@@ -3438,31 +3331,139 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc469_f",
-      "contest_id": "abc469",
-      "title": "F. GCD Maximum Spanning Tree",
-      "difficulty": 1567,
-      "url": "https://atcoder.jp/contests/abc469/tasks/abc469_f",
+      "problem_id": "arc098_b",
+      "contest_id": "abc098",
+      "title": "D. Xor Sum 2",
+      "difficulty": 1404,
+      "url": "https://atcoder.jp/contests/abc098/tasks/arc098_b",
       "weights": {
-        "IMP": 11,
-        "DS": 11,
-        "GRP": 34,
-        "DP": 7,
-        "MTH": 7,
-        "INS": 15,
-        "OPT": 15
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
       },
       "tags": [
         {
-          "param": "GRP",
-          "arrows": "↑↑"
+          "param": "INS",
+          "arrows": "↑"
         },
         {
-          "param": "INS",
+          "param": "OPT",
           "arrows": "↑"
         }
       ],
-      "one_line_summary": "グラフ・木とひらめき・考察の総合力が試されるステップアップ良問！"
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc124_d",
+      "contest_id": "abc124",
+      "title": "D. Handstand",
+      "difficulty": 1138,
+      "url": "https://atcoder.jp/contests/abc124/tasks/abc124_d",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc178_a",
+      "contest_id": "arc178",
+      "title": "A. Good Permutation 2",
+      "difficulty": 438,
+      "url": "https://atcoder.jp/contests/arc178/tasks/arc178_a",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc231_b",
+      "contest_id": "arc231",
+      "title": "B. Three Mex",
+      "difficulty": 1418,
+      "url": "https://atcoder.jp/contests/arc231/tasks/arc231_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc480_b",
+      "contest_id": "abc480",
+      "title": "B. Invalid Vote",
+      "difficulty": 201,
+      "url": "https://atcoder.jp/contests/abc480/tasks/abc480_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
       "problem_id": "abc032_b",
@@ -3492,11 +3493,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc035_b",
-      "contest_id": "arc035",
-      "title": "B. アットコーダー王国のコンテスト事情",
-      "difficulty": 949,
-      "url": "https://atcoder.jp/contests/arc035/tasks/arc035_b",
+      "problem_id": "arc154_b",
+      "contest_id": "arc154",
+      "title": "B. New Place",
+      "difficulty": 1027,
+      "url": "https://atcoder.jp/contests/arc154/tasks/arc154_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3519,11 +3520,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc184_e",
-      "contest_id": "abc184",
-      "title": "E. Third Avenue",
-      "difficulty": 1418,
-      "url": "https://atcoder.jp/contests/abc184/tasks/abc184_e",
+      "problem_id": "abc177_d",
+      "contest_id": "abc177",
+      "title": "D. Friends",
+      "difficulty": 732,
+      "url": "https://atcoder.jp/contests/abc177/tasks/abc177_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3546,11 +3547,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc181_e",
-      "contest_id": "abc181",
-      "title": "E. Transformable Teacher",
-      "difficulty": 1193,
-      "url": "https://atcoder.jp/contests/abc181/tasks/abc181_e",
+      "problem_id": "arc069_a",
+      "contest_id": "abc055",
+      "title": "C. Scc Puzzle",
+      "difficulty": 561,
+      "url": "https://atcoder.jp/contests/abc055/tasks/arc069_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3573,11 +3574,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc134_d",
-      "contest_id": "abc134",
-      "title": "D. Preparing Boxes",
-      "difficulty": 926,
-      "url": "https://atcoder.jp/contests/abc134/tasks/abc134_d",
+      "problem_id": "abc138_d",
+      "contest_id": "abc138",
+      "title": "D. Ki",
+      "difficulty": 920,
+      "url": "https://atcoder.jp/contests/abc138/tasks/abc138_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3600,11 +3601,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc184_f",
-      "contest_id": "abc184",
-      "title": "F. Programming Contest",
-      "difficulty": 1423,
-      "url": "https://atcoder.jp/contests/abc184/tasks/abc184_f",
+      "problem_id": "abc209_c",
+      "contest_id": "abc209",
+      "title": "C. Not Equal",
+      "difficulty": 285,
+      "url": "https://atcoder.jp/contests/abc209/tasks/abc209_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3627,11 +3628,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc173_c",
-      "contest_id": "abc173",
-      "title": "C. H and V",
-      "difficulty": 653,
-      "url": "https://atcoder.jp/contests/abc173/tasks/abc173_c",
+      "problem_id": "abc201_c",
+      "contest_id": "abc201",
+      "title": "C. Secret Number",
+      "difficulty": 439,
+      "url": "https://atcoder.jp/contests/abc201/tasks/abc201_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3654,11 +3655,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc195_c",
-      "contest_id": "abc195",
-      "title": "C. Comma",
-      "difficulty": 265,
-      "url": "https://atcoder.jp/contests/abc195/tasks/abc195_c",
+      "problem_id": "arc182_b",
+      "contest_id": "arc182",
+      "title": "B. |{floor(A_i/2^k)}|",
+      "difficulty": 1049,
+      "url": "https://atcoder.jp/contests/arc182/tasks/arc182_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3681,11 +3682,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc180_d",
-      "contest_id": "abc180",
-      "title": "D. Takahashi Unevolved",
-      "difficulty": 752,
-      "url": "https://atcoder.jp/contests/abc180/tasks/abc180_d",
+      "problem_id": "arc040_c",
+      "contest_id": "arc040",
+      "title": "C. Z塗り",
+      "difficulty": 1269,
+      "url": "https://atcoder.jp/contests/arc040/tasks/arc040_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3708,11 +3709,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc099_a",
-      "contest_id": "abc101",
-      "title": "C. Minimization",
-      "difficulty": 579,
-      "url": "https://atcoder.jp/contests/abc101/tasks/arc099_a",
+      "problem_id": "arc139_a",
+      "contest_id": "arc139",
+      "title": "A. Trailing Zeros",
+      "difficulty": 599,
+      "url": "https://atcoder.jp/contests/arc139/tasks/arc139_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3789,11 +3790,11 @@
       "one_line_summary": "グラフ・木とひらめき・考察の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc076_a",
-      "contest_id": "abc065",
-      "title": "C. Reconciled?",
-      "difficulty": 684,
-      "url": "https://atcoder.jp/contests/abc065/tasks/arc076_a",
+      "problem_id": "agc024_a",
+      "contest_id": "agc024",
+      "title": "A. Fairness",
+      "difficulty": 211,
+      "url": "https://atcoder.jp/contests/agc024/tasks/agc024_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3816,11 +3817,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc102_a",
-      "contest_id": "abc108",
-      "title": "C. Triangular Relationship",
-      "difficulty": 966,
-      "url": "https://atcoder.jp/contests/abc108/tasks/arc102_a",
+      "problem_id": "arc219_a",
+      "contest_id": "arc219",
+      "title": "A. Similarity",
+      "difficulty": 557,
+      "url": "https://atcoder.jp/contests/arc219/tasks/arc219_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3843,11 +3844,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc177_c",
-      "contest_id": "abc177",
-      "title": "C. Sum of product of pairs",
-      "difficulty": 386,
-      "url": "https://atcoder.jp/contests/abc177/tasks/abc177_c",
+      "problem_id": "arc174_a",
+      "contest_id": "arc174",
+      "title": "A. A Multiply",
+      "difficulty": 467,
+      "url": "https://atcoder.jp/contests/arc174/tasks/arc174_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3870,11 +3871,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc138_d",
-      "contest_id": "abc138",
-      "title": "D. Ki",
-      "difficulty": 920,
-      "url": "https://atcoder.jp/contests/abc138/tasks/abc138_d",
+      "problem_id": "abc165_c",
+      "contest_id": "abc165",
+      "title": "C. Many Requirements",
+      "difficulty": 1136,
+      "url": "https://atcoder.jp/contests/abc165/tasks/abc165_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3897,11 +3898,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc127_b",
+      "problem_id": "arc127_a",
       "contest_id": "arc127",
-      "title": "B. Ternary Strings",
-      "difficulty": 1594,
-      "url": "https://atcoder.jp/contests/arc127/tasks/arc127_b",
+      "title": "A. Leading 1s",
+      "difficulty": 808,
+      "url": "https://atcoder.jp/contests/arc127/tasks/arc127_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3924,11 +3925,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc155_b",
-      "contest_id": "arc155",
-      "title": "B. Abs Abs Function",
-      "difficulty": 1565,
-      "url": "https://atcoder.jp/contests/arc155/tasks/arc155_b",
+      "problem_id": "abc163_d",
+      "contest_id": "abc163",
+      "title": "D. Sum of Large Numbers",
+      "difficulty": 960,
+      "url": "https://atcoder.jp/contests/abc163/tasks/abc163_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3951,11 +3952,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc019_2",
-      "contest_id": "arc019",
-      "title": "B. こだわりの名前",
-      "difficulty": 1209,
-      "url": "https://atcoder.jp/contests/arc019/tasks/arc019_2",
+      "problem_id": "arc031_2",
+      "contest_id": "arc031",
+      "title": "B. 埋め立て",
+      "difficulty": 1106,
+      "url": "https://atcoder.jp/contests/arc031/tasks/arc031_2",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -3978,11 +3979,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc018_a",
-      "contest_id": "agc018",
-      "title": "A. Getting Difference",
-      "difficulty": 947,
-      "url": "https://atcoder.jp/contests/agc018/tasks/agc018_a",
+      "problem_id": "arc081_b",
+      "contest_id": "abc071",
+      "title": "D. Coloring Dominoes",
+      "difficulty": 1165,
+      "url": "https://atcoder.jp/contests/abc071/tasks/arc081_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4059,11 +4060,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc039_a",
-      "contest_id": "arc039",
-      "title": "A. A - B problem",
-      "difficulty": 494,
-      "url": "https://atcoder.jp/contests/arc039/tasks/arc039_a",
+      "problem_id": "abc202_c",
+      "contest_id": "abc202",
+      "title": "C. Made Up",
+      "difficulty": 204,
+      "url": "https://atcoder.jp/contests/abc202/tasks/abc202_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4086,50 +4087,23 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc013_2",
-      "contest_id": "arc013",
-      "title": "B. 引越しできるかな？",
-      "difficulty": 788,
-      "url": "https://atcoder.jp/contests/arc013/tasks/arc013_2",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc142_c",
-      "contest_id": "arc142",
-      "title": "C. Tree Queries",
-      "difficulty": 1347,
-      "url": "https://atcoder.jp/contests/arc142/tasks/arc142_c",
+      "problem_id": "arc034_3",
+      "contest_id": "arc034",
+      "title": "C. 約数かつ倍数",
+      "difficulty": 1584,
+      "url": "https://atcoder.jp/contests/arc034/tasks/arc034_3",
       "weights": {
         "IMP": 11,
         "DS": 11,
-        "GRP": 34,
+        "GRP": 7,
         "DP": 7,
-        "MTH": 7,
+        "MTH": 34,
         "INS": 15,
         "OPT": 15
       },
       "tags": [
         {
-          "param": "GRP",
+          "param": "MTH",
           "arrows": "↑↑"
         },
         {
@@ -4137,14 +4111,14 @@
           "arrows": "↑"
         }
       ],
-      "one_line_summary": "グラフ・木とひらめき・考察の総合力が試されるステップアップ良問！"
+      "one_line_summary": "数学・数え上げとひらめき・考察の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc113_c",
-      "contest_id": "arc113",
-      "title": "C. String Invasion",
-      "difficulty": 829,
-      "url": "https://atcoder.jp/contests/arc113/tasks/arc113_c",
+      "problem_id": "abc195_d",
+      "contest_id": "abc195",
+      "title": "D. Shipping Center",
+      "difficulty": 945,
+      "url": "https://atcoder.jp/contests/abc195/tasks/abc195_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4167,11 +4141,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc090_a",
-      "contest_id": "abc087",
-      "title": "C. Candies",
-      "difficulty": 312,
-      "url": "https://atcoder.jp/contests/abc087/tasks/arc090_a",
+      "problem_id": "arc126_a",
+      "contest_id": "arc126",
+      "title": "A. Make 10",
+      "difficulty": 465,
+      "url": "https://atcoder.jp/contests/arc126/tasks/arc126_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4194,11 +4168,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc219_c",
-      "contest_id": "arc219",
-      "title": "C. Traveling Door-to-Door Salesman (Elevator)",
-      "difficulty": 1598,
-      "url": "https://atcoder.jp/contests/arc219/tasks/arc219_c",
+      "problem_id": "arc008_2",
+      "contest_id": "arc008",
+      "title": "B. 謎のたこ焼きおじさん",
+      "difficulty": 772,
+      "url": "https://atcoder.jp/contests/arc008/tasks/arc008_2",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4221,11 +4195,38 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc154_b",
-      "contest_id": "arc154",
-      "title": "B. New Place",
-      "difficulty": 1027,
-      "url": "https://atcoder.jp/contests/arc154/tasks/arc154_b",
+      "problem_id": "agc034_a",
+      "contest_id": "agc034",
+      "title": "A. Kenken Race",
+      "difficulty": 662,
+      "url": "https://atcoder.jp/contests/agc034/tasks/agc034_a",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc054_a",
+      "contest_id": "arc054",
+      "title": "A. 動く歩道",
+      "difficulty": 771,
+      "url": "https://atcoder.jp/contests/arc054/tasks/arc054_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4329,65 +4330,11 @@
       "one_line_summary": "実装・構築とひらめき・考察の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc172_c",
-      "contest_id": "abc172",
-      "title": "C. Tsundoku",
-      "difficulty": 930,
-      "url": "https://atcoder.jp/contests/abc172/tasks/abc172_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc165_c",
-      "contest_id": "abc165",
-      "title": "C. Many Requirements",
-      "difficulty": 1136,
-      "url": "https://atcoder.jp/contests/abc165/tasks/abc165_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc169_c",
+      "problem_id": "abc169_b",
       "contest_id": "abc169",
-      "title": "C. Multiplication 3",
-      "difficulty": 597,
-      "url": "https://atcoder.jp/contests/abc169/tasks/abc169_c",
+      "title": "B. Multiplication 2",
+      "difficulty": 352,
+      "url": "https://atcoder.jp/contests/abc169/tasks/abc169_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4410,11 +4357,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc205_b",
-      "contest_id": "arc205",
-      "title": "B. Triangle Toggle",
-      "difficulty": 1361,
-      "url": "https://atcoder.jp/contests/arc205/tasks/arc205_b",
+      "problem_id": "abc166_e",
+      "contest_id": "abc166",
+      "title": "E. This Message Will Self-Destruct in 5s",
+      "difficulty": 1062,
+      "url": "https://atcoder.jp/contests/abc166/tasks/abc166_e",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4437,158 +4384,23 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc134_c",
-      "contest_id": "arc134",
-      "title": "C. The Majority",
-      "difficulty": 1560,
-      "url": "https://atcoder.jp/contests/arc134/tasks/arc134_c",
+      "problem_id": "arc093_b",
+      "contest_id": "abc092",
+      "title": "D. Grid Components",
+      "difficulty": 1445,
+      "url": "https://atcoder.jp/contests/abc092/tasks/arc093_b",
       "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc158_a",
-      "contest_id": "arc158",
-      "title": "A. +3 +5 +7",
-      "difficulty": 720,
-      "url": "https://atcoder.jp/contests/arc158/tasks/arc158_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc201_c",
-      "contest_id": "abc201",
-      "title": "C. Secret Number",
-      "difficulty": 439,
-      "url": "https://atcoder.jp/contests/abc201/tasks/abc201_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "agc004_a",
-      "contest_id": "agc004",
-      "title": "A. Divide a Cuboid",
-      "difficulty": 558,
-      "url": "https://atcoder.jp/contests/agc004/tasks/agc004_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc195_d",
-      "contest_id": "abc195",
-      "title": "D. Shipping Center",
-      "difficulty": 945,
-      "url": "https://atcoder.jp/contests/abc195/tasks/abc195_d",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc185_f",
-      "contest_id": "abc185",
-      "title": "F. Range Xor Query",
-      "difficulty": 1053,
-      "url": "https://atcoder.jp/contests/abc185/tasks/abc185_f",
-      "weights": {
-        "IMP": 12,
-        "DS": 34,
+        "IMP": 32,
+        "DS": 12,
         "GRP": 8,
         "DP": 8,
         "MTH": 8,
-        "INS": 15,
-        "OPT": 15
+        "INS": 16,
+        "OPT": 16
       },
       "tags": [
         {
-          "param": "DS",
+          "param": "IMP",
           "arrows": "↑↑"
         },
         {
@@ -4596,14 +4408,14 @@
           "arrows": "↑"
         }
       ],
-      "one_line_summary": "データ構造とひらめき・考察の総合力が試されるステップアップ良問！"
+      "one_line_summary": "実装・構築とひらめき・考察の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc182_d",
-      "contest_id": "abc182",
-      "title": "D. Wandering",
-      "difficulty": 701,
-      "url": "https://atcoder.jp/contests/abc182/tasks/abc182_d",
+      "problem_id": "arc205_a",
+      "contest_id": "arc205",
+      "title": "A. 2x2 Erasing",
+      "difficulty": 283,
+      "url": "https://atcoder.jp/contests/arc205/tasks/arc205_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4626,65 +4438,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc476_e",
-      "contest_id": "abc476",
-      "title": "E. Min-Max Swap",
-      "difficulty": 964,
-      "url": "https://atcoder.jp/contests/abc476/tasks/abc476_e",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc096_b",
-      "contest_id": "abc095",
-      "title": "D. Static Sushi",
-      "difficulty": 1526,
-      "url": "https://atcoder.jp/contests/abc095/tasks/arc096_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc041_c",
-      "contest_id": "abc041",
-      "title": "C. 背の順",
-      "difficulty": 629,
-      "url": "https://atcoder.jp/contests/abc041/tasks/abc041_c",
+      "problem_id": "arc134_b",
+      "contest_id": "arc134",
+      "title": "B. Reserve or Reverse",
+      "difficulty": 934,
+      "url": "https://atcoder.jp/contests/arc134/tasks/arc134_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4734,6 +4492,168 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
+      "problem_id": "arc138_a",
+      "contest_id": "arc138",
+      "title": "A. Larger Score",
+      "difficulty": 837,
+      "url": "https://atcoder.jp/contests/arc138/tasks/arc138_a",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc150_c",
+      "contest_id": "abc150",
+      "title": "C. Count Order",
+      "difficulty": 422,
+      "url": "https://atcoder.jp/contests/abc150/tasks/abc150_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc196_c",
+      "contest_id": "abc196",
+      "title": "C. Doubled",
+      "difficulty": 244,
+      "url": "https://atcoder.jp/contests/abc196/tasks/abc196_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc186_d",
+      "contest_id": "abc186",
+      "title": "D. Sum of difference",
+      "difficulty": 436,
+      "url": "https://atcoder.jp/contests/abc186/tasks/abc186_d",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc126_b",
+      "contest_id": "arc126",
+      "title": "B. Cross-free Matching",
+      "difficulty": 1370,
+      "url": "https://atcoder.jp/contests/arc126/tasks/arc126_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc145_a",
+      "contest_id": "arc145",
+      "title": "A. AB Palindrome",
+      "difficulty": 596,
+      "url": "https://atcoder.jp/contests/arc145/tasks/arc145_a",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
       "problem_id": "arc171_b",
       "contest_id": "arc171",
       "title": "B. Chmax",
@@ -4761,11 +4681,92 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc198_b",
-      "contest_id": "arc198",
-      "title": "B. Rivalry",
-      "difficulty": 1183,
-      "url": "https://atcoder.jp/contests/arc198/tasks/arc198_b",
+      "problem_id": "abc041_c",
+      "contest_id": "abc041",
+      "title": "C. 背の順",
+      "difficulty": 629,
+      "url": "https://atcoder.jp/contests/abc041/tasks/abc041_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc157_b",
+      "contest_id": "arc157",
+      "title": "B. XYYYX",
+      "difficulty": 1529,
+      "url": "https://atcoder.jp/contests/arc157/tasks/arc157_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc090_b",
+      "contest_id": "abc087",
+      "title": "D. People on a Line",
+      "difficulty": 1452,
+      "url": "https://atcoder.jp/contests/abc087/tasks/arc090_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc461_e",
+      "contest_id": "abc461",
+      "title": "E. E-liter",
+      "difficulty": 1431,
+      "url": "https://atcoder.jp/contests/abc461/tasks/abc461_e",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4815,11 +4816,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc162_d",
-      "contest_id": "abc162",
-      "title": "D. RGB Triplets",
-      "difficulty": 757,
-      "url": "https://atcoder.jp/contests/abc162/tasks/abc162_d",
+      "problem_id": "agc031_a",
+      "contest_id": "agc031",
+      "title": "A. Colorful Subsequence",
+      "difficulty": 953,
+      "url": "https://atcoder.jp/contests/agc031/tasks/agc031_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4842,11 +4843,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc013_1",
+      "problem_id": "arc013_2",
       "contest_id": "arc013",
-      "title": "A. 梱包できるかな？",
-      "difficulty": 585,
-      "url": "https://atcoder.jp/contests/arc013/tasks/arc013_1",
+      "title": "B. 引越しできるかな？",
+      "difficulty": 788,
+      "url": "https://atcoder.jp/contests/arc013/tasks/arc013_2",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4896,31 +4897,31 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc183_d",
-      "contest_id": "abc183",
-      "title": "D. Water Heater",
-      "difficulty": 662,
-      "url": "https://atcoder.jp/contests/abc183/tasks/abc183_d",
+      "problem_id": "arc208_b",
+      "contest_id": "arc208",
+      "title": "B. Sum of Mod",
+      "difficulty": 1087,
+      "url": "https://atcoder.jp/contests/arc208/tasks/arc208_b",
       "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
+        "IMP": 11,
+        "DS": 11,
+        "GRP": 7,
+        "DP": 7,
+        "MTH": 34,
+        "INS": 15,
+        "OPT": 15
       },
       "tags": [
         {
-          "param": "INS",
-          "arrows": "↑"
+          "param": "MTH",
+          "arrows": "↑↑"
         },
         {
-          "param": "OPT",
+          "param": "INS",
           "arrows": "↑"
         }
       ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+      "one_line_summary": "数学・数え上げとひらめき・考察の総合力が試されるステップアップ良問！"
     },
     {
       "problem_id": "abc085_d",
@@ -4950,11 +4951,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc178_b",
-      "contest_id": "arc178",
-      "title": "B. 1 + 6 = 7",
-      "difficulty": 1492,
-      "url": "https://atcoder.jp/contests/arc178/tasks/arc178_b",
+      "problem_id": "arc072_a",
+      "contest_id": "abc059",
+      "title": "C. Sequence",
+      "difficulty": 1409,
+      "url": "https://atcoder.jp/contests/abc059/tasks/arc072_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -4977,11 +4978,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc131_c",
-      "contest_id": "arc131",
-      "title": "C. Zero XOR",
-      "difficulty": 1162,
-      "url": "https://atcoder.jp/contests/arc131/tasks/arc131_c",
+      "problem_id": "abc210_d",
+      "contest_id": "abc210",
+      "title": "D. National Railway",
+      "difficulty": 1507,
+      "url": "https://atcoder.jp/contests/abc210/tasks/abc210_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5004,11 +5005,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc131_d",
-      "contest_id": "abc131",
-      "title": "D. Megalomania",
-      "difficulty": 588,
-      "url": "https://atcoder.jp/contests/abc131/tasks/abc131_d",
+      "problem_id": "abc443_d",
+      "contest_id": "abc443",
+      "title": "D. Pawn Line",
+      "difficulty": 738,
+      "url": "https://atcoder.jp/contests/abc443/tasks/abc443_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5031,11 +5032,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc003_a",
-      "contest_id": "agc003",
-      "title": "A. Wanna go back home",
-      "difficulty": 436,
-      "url": "https://atcoder.jp/contests/agc003/tasks/agc003_a",
+      "problem_id": "arc012_2",
+      "contest_id": "arc012",
+      "title": "B. アキレスと亀",
+      "difficulty": 219,
+      "url": "https://atcoder.jp/contests/arc012/tasks/arc012_2",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5058,11 +5059,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc225_d",
-      "contest_id": "arc225",
-      "title": "D. Gap Swap (easy)",
-      "difficulty": 1534,
-      "url": "https://atcoder.jp/contests/arc225/tasks/arc225_d",
+      "problem_id": "abc161_f",
+      "contest_id": "abc161",
+      "title": "F. Division or Subtraction",
+      "difficulty": 1528,
+      "url": "https://atcoder.jp/contests/abc161/tasks/abc161_f",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5085,11 +5086,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc029_b",
-      "contest_id": "agc029",
-      "title": "B. Powers of two",
-      "difficulty": 1566,
-      "url": "https://atcoder.jp/contests/agc029/tasks/agc029_b",
+      "problem_id": "abc137_d",
+      "contest_id": "abc137",
+      "title": "D. Summer Vacation",
+      "difficulty": 1313,
+      "url": "https://atcoder.jp/contests/abc137/tasks/abc137_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5112,11 +5113,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc010_1",
-      "contest_id": "arc010",
-      "title": "A. 名刺交換",
-      "difficulty": 258,
-      "url": "https://atcoder.jp/contests/arc010/tasks/arc010_1",
+      "problem_id": "abc459_d",
+      "contest_id": "abc459",
+      "title": "D. Adjacent Distinct String",
+      "difficulty": 701,
+      "url": "https://atcoder.jp/contests/abc459/tasks/abc459_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5139,11 +5140,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc174_d",
-      "contest_id": "abc174",
-      "title": "D. Alter Altar",
-      "difficulty": 486,
-      "url": "https://atcoder.jp/contests/abc174/tasks/abc174_d",
+      "problem_id": "abc198_d",
+      "contest_id": "abc198",
+      "title": "D. Send More Money",
+      "difficulty": 1224,
+      "url": "https://atcoder.jp/contests/abc198/tasks/abc198_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5220,11 +5221,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc024_c",
-      "contest_id": "agc024",
-      "title": "C. Sequence Growing Easy",
-      "difficulty": 1279,
-      "url": "https://atcoder.jp/contests/agc024/tasks/agc024_c",
+      "problem_id": "arc191_a",
+      "contest_id": "arc191",
+      "title": "A. Replace Digits",
+      "difficulty": 1096,
+      "url": "https://atcoder.jp/contests/arc191/tasks/arc191_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5247,11 +5248,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc014_b",
+      "problem_id": "agc014_a",
       "contest_id": "agc014",
-      "title": "B. Unplanned Queries",
-      "difficulty": 1236,
-      "url": "https://atcoder.jp/contests/agc014/tasks/agc014_b",
+      "title": "A. Cookie Exchanges",
+      "difficulty": 296,
+      "url": "https://atcoder.jp/contests/agc014/tasks/agc014_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5274,11 +5275,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc111_b",
-      "contest_id": "arc111",
-      "title": "B. Reversible Cards",
-      "difficulty": 1334,
-      "url": "https://atcoder.jp/contests/arc111/tasks/arc111_b",
+      "problem_id": "agc037_a",
+      "contest_id": "agc037",
+      "title": "A. Dividing a String",
+      "difficulty": 263,
+      "url": "https://atcoder.jp/contests/agc037/tasks/agc037_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5301,11 +5302,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc031_b",
-      "contest_id": "agc031",
-      "title": "B. Reversi",
-      "difficulty": 1315,
-      "url": "https://atcoder.jp/contests/agc031/tasks/agc031_b",
+      "problem_id": "arc113_a",
+      "contest_id": "arc113",
+      "title": "A. A*B*C",
+      "difficulty": 237,
+      "url": "https://atcoder.jp/contests/arc113/tasks/arc113_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5355,11 +5356,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc064_a",
-      "contest_id": "abc048",
-      "title": "C. Boxes and Candies",
-      "difficulty": 1164,
-      "url": "https://atcoder.jp/contests/abc048/tasks/arc064_a",
+      "problem_id": "abc146_c",
+      "contest_id": "abc146",
+      "title": "C. Buy an Integer",
+      "difficulty": 741,
+      "url": "https://atcoder.jp/contests/abc146/tasks/abc146_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5382,11 +5383,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc054_a",
-      "contest_id": "arc054",
-      "title": "A. 動く歩道",
-      "difficulty": 771,
-      "url": "https://atcoder.jp/contests/arc054/tasks/arc054_a",
+      "problem_id": "abc194_d",
+      "contest_id": "abc194",
+      "title": "D. Journey",
+      "difficulty": 1078,
+      "url": "https://atcoder.jp/contests/abc194/tasks/abc194_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5409,11 +5410,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc179_c",
-      "contest_id": "abc179",
-      "title": "C. A x B + C",
-      "difficulty": 283,
-      "url": "https://atcoder.jp/contests/abc179/tasks/abc179_c",
+      "problem_id": "arc017_2",
+      "contest_id": "arc017",
+      "title": "B. 解像度が低い。",
+      "difficulty": 1085,
+      "url": "https://atcoder.jp/contests/arc017/tasks/arc017_2",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5436,11 +5437,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc155_c",
-      "contest_id": "abc155",
-      "title": "C. Poll",
-      "difficulty": 236,
-      "url": "https://atcoder.jp/contests/abc155/tasks/abc155_c",
+      "problem_id": "agc014_b",
+      "contest_id": "agc014",
+      "title": "B. Unplanned Queries",
+      "difficulty": 1236,
+      "url": "https://atcoder.jp/contests/agc014/tasks/agc014_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5463,11 +5464,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc132_b",
-      "contest_id": "arc132",
-      "title": "B. Shift and Reverse",
-      "difficulty": 753,
-      "url": "https://atcoder.jp/contests/arc132/tasks/arc132_b",
+      "problem_id": "arc034_1",
+      "contest_id": "arc034",
+      "title": "A. 首席",
+      "difficulty": 203,
+      "url": "https://atcoder.jp/contests/arc034/tasks/arc034_1",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5490,11 +5491,38 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc137_d",
-      "contest_id": "abc137",
-      "title": "D. Summer Vacation",
-      "difficulty": 1313,
-      "url": "https://atcoder.jp/contests/abc137/tasks/abc137_d",
+      "problem_id": "abc129_e",
+      "contest_id": "abc129",
+      "title": "E. Sum Equals Xor",
+      "difficulty": 1547,
+      "url": "https://atcoder.jp/contests/abc129/tasks/abc129_e",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc174_b",
+      "contest_id": "arc174",
+      "title": "B. Bought Review",
+      "difficulty": 882,
+      "url": "https://atcoder.jp/contests/arc174/tasks/arc174_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5598,11 +5626,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc205_c",
-      "contest_id": "arc205",
-      "title": "C. No Collision Moves",
-      "difficulty": 1381,
-      "url": "https://atcoder.jp/contests/arc205/tasks/arc205_c",
+      "problem_id": "arc067_b",
+      "contest_id": "abc052",
+      "title": "D. Walk and Teleport",
+      "difficulty": 1060,
+      "url": "https://atcoder.jp/contests/abc052/tasks/arc067_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5625,11 +5653,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc129_e",
-      "contest_id": "abc129",
-      "title": "E. Sum Equals Xor",
-      "difficulty": 1547,
-      "url": "https://atcoder.jp/contests/abc129/tasks/abc129_e",
+      "problem_id": "abc173_d",
+      "contest_id": "abc173",
+      "title": "D. Chat in a Circle",
+      "difficulty": 720,
+      "url": "https://atcoder.jp/contests/abc173/tasks/abc173_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5652,11 +5680,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc483_e",
-      "contest_id": "abc483",
-      "title": "E. Typo Pairs",
-      "difficulty": 1473,
-      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_e",
+      "problem_id": "arc043_a",
+      "contest_id": "arc043",
+      "title": "A. 点数変換",
+      "difficulty": 850,
+      "url": "https://atcoder.jp/contests/arc043/tasks/arc043_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5679,11 +5707,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc139_a",
-      "contest_id": "arc139",
-      "title": "A. Trailing Zeros",
-      "difficulty": 599,
-      "url": "https://atcoder.jp/contests/arc139/tasks/arc139_a",
+      "problem_id": "arc116_c",
+      "contest_id": "arc116",
+      "title": "C. Multiple Sequences",
+      "difficulty": 1468,
+      "url": "https://atcoder.jp/contests/arc116/tasks/arc116_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5706,11 +5734,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc135_b",
-      "contest_id": "arc135",
-      "title": "B. Sum of Three Terms",
-      "difficulty": 1239,
-      "url": "https://atcoder.jp/contests/arc135/tasks/arc135_b",
+      "problem_id": "arc011_1",
+      "contest_id": "arc011",
+      "title": "A. 鉛筆リサイクルの新技術",
+      "difficulty": 401,
+      "url": "https://atcoder.jp/contests/arc011/tasks/arc011_1",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5733,11 +5761,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc107_b",
-      "contest_id": "arc107",
-      "title": "B. Quadruple",
-      "difficulty": 633,
-      "url": "https://atcoder.jp/contests/arc107/tasks/arc107_b",
+      "problem_id": "arc133_c",
+      "contest_id": "arc133",
+      "title": "C. Row Column Sums",
+      "difficulty": 1583,
+      "url": "https://atcoder.jp/contests/arc133/tasks/arc133_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5760,11 +5788,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc223_b",
-      "contest_id": "arc223",
-      "title": "B. Valid Arrays by K-Divisible Swaps",
-      "difficulty": 1323,
-      "url": "https://atcoder.jp/contests/arc223/tasks/arc223_b",
+      "problem_id": "abc131_d",
+      "contest_id": "abc131",
+      "title": "D. Megalomania",
+      "difficulty": 588,
+      "url": "https://atcoder.jp/contests/abc131/tasks/abc131_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5787,11 +5815,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc229_a",
-      "contest_id": "arc229",
-      "title": "A. AtCoder Reverse Contest",
-      "difficulty": 1034,
-      "url": "https://atcoder.jp/contests/arc229/tasks/arc229_a",
+      "problem_id": "arc046_b",
+      "contest_id": "arc046",
+      "title": "B. 石取り大作戦",
+      "difficulty": 1260,
+      "url": "https://atcoder.jp/contests/arc046/tasks/arc046_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5814,11 +5842,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc224_a",
-      "contest_id": "arc224",
-      "title": "A. Attach 00",
-      "difficulty": 213,
-      "url": "https://atcoder.jp/contests/arc224/tasks/arc224_a",
+      "problem_id": "arc140_b",
+      "contest_id": "arc140",
+      "title": "B. Shorten ARC",
+      "difficulty": 1092,
+      "url": "https://atcoder.jp/contests/arc140/tasks/arc140_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5895,11 +5923,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc035_a",
-      "contest_id": "agc035",
-      "title": "A. XOR Circle",
-      "difficulty": 640,
-      "url": "https://atcoder.jp/contests/agc035/tasks/agc035_a",
+      "problem_id": "abc180_d",
+      "contest_id": "abc180",
+      "title": "D. Takahashi Unevolved",
+      "difficulty": 752,
+      "url": "https://atcoder.jp/contests/abc180/tasks/abc180_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5922,11 +5950,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc041_b",
-      "contest_id": "arc041",
-      "title": "B. アメーバ",
-      "difficulty": 1044,
-      "url": "https://atcoder.jp/contests/arc041/tasks/arc041_b",
+      "problem_id": "arc014_2",
+      "contest_id": "arc014",
+      "title": "B. あの日したしりとりの結果を僕達はまだ知らない。",
+      "difficulty": 606,
+      "url": "https://atcoder.jp/contests/arc014/tasks/arc014_2",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5949,11 +5977,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc182_b",
-      "contest_id": "arc182",
-      "title": "B. |{floor(A_i/2^k)}|",
-      "difficulty": 1049,
-      "url": "https://atcoder.jp/contests/arc182/tasks/arc182_b",
+      "problem_id": "arc022_2",
+      "contest_id": "arc022",
+      "title": "B. 細長いお菓子",
+      "difficulty": 1395,
+      "url": "https://atcoder.jp/contests/arc022/tasks/arc022_2",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -5976,11 +6004,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc062_a",
-      "contest_id": "agc062",
-      "title": "A. Right Side Character ",
-      "difficulty": 1099,
-      "url": "https://atcoder.jp/contests/agc062/tasks/agc062_a",
+      "problem_id": "abc178_c",
+      "contest_id": "abc178",
+      "title": "C. Ubiquity",
+      "difficulty": 653,
+      "url": "https://atcoder.jp/contests/abc178/tasks/abc178_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6003,11 +6031,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc100_a",
-      "contest_id": "abc102",
-      "title": "C. Linear Approximation",
-      "difficulty": 1089,
-      "url": "https://atcoder.jp/contests/abc102/tasks/arc100_a",
+      "problem_id": "abc200_c",
+      "contest_id": "abc200",
+      "title": "C. Ringo's Favorite Numbers 2",
+      "difficulty": 208,
+      "url": "https://atcoder.jp/contests/abc200/tasks/abc200_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6030,11 +6058,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc204_d",
-      "contest_id": "abc204",
-      "title": "D. Cooking",
-      "difficulty": 832,
-      "url": "https://atcoder.jp/contests/abc204/tasks/abc204_d",
+      "problem_id": "arc155_a",
+      "contest_id": "arc155",
+      "title": "A. ST and TS  Palindrome",
+      "difficulty": 1548,
+      "url": "https://atcoder.jp/contests/arc155/tasks/arc155_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6111,11 +6139,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc178_a",
-      "contest_id": "arc178",
-      "title": "A. Good Permutation 2",
-      "difficulty": 438,
-      "url": "https://atcoder.jp/contests/arc178/tasks/arc178_a",
+      "problem_id": "arc177_c",
+      "contest_id": "arc177",
+      "title": "C. Routing",
+      "difficulty": 1055,
+      "url": "https://atcoder.jp/contests/arc177/tasks/arc177_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6138,11 +6166,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc140_c",
-      "contest_id": "arc140",
-      "title": "C. ABS Permutation (LIS ver.)",
-      "difficulty": 1596,
-      "url": "https://atcoder.jp/contests/arc140/tasks/arc140_c",
+      "problem_id": "arc010_2",
+      "contest_id": "arc010",
+      "title": "B. 超大型連休",
+      "difficulty": 1107,
+      "url": "https://atcoder.jp/contests/arc010/tasks/arc010_2",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6165,11 +6193,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc106_c",
-      "contest_id": "arc106",
-      "title": "C. Solutions",
-      "difficulty": 1225,
-      "url": "https://atcoder.jp/contests/arc106/tasks/arc106_c",
+      "problem_id": "abc141_d",
+      "contest_id": "abc141",
+      "title": "D. Powerful Discount Tickets",
+      "difficulty": 823,
+      "url": "https://atcoder.jp/contests/abc141/tasks/abc141_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6192,11 +6220,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc468_c",
-      "contest_id": "abc468",
-      "title": "C. Between P and Q",
-      "difficulty": 298,
-      "url": "https://atcoder.jp/contests/abc468/tasks/abc468_c",
+      "problem_id": "arc091_b",
+      "contest_id": "abc090",
+      "title": "D. Remainder Reminder",
+      "difficulty": 1129,
+      "url": "https://atcoder.jp/contests/abc090/tasks/arc091_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6219,11 +6247,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc146_b",
-      "contest_id": "arc146",
-      "title": "B. Plus and AND",
-      "difficulty": 1335,
-      "url": "https://atcoder.jp/contests/arc146/tasks/arc146_b",
+      "problem_id": "abc145_d",
+      "contest_id": "abc145",
+      "title": "D. Knight",
+      "difficulty": 1009,
+      "url": "https://atcoder.jp/contests/abc145/tasks/abc145_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6246,11 +6274,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc166_e",
-      "contest_id": "abc166",
-      "title": "E. This Message Will Self-Destruct in 5s",
-      "difficulty": 1062,
-      "url": "https://atcoder.jp/contests/abc166/tasks/abc166_e",
+      "problem_id": "arc130_b",
+      "contest_id": "arc130",
+      "title": "B. Colorful Lines",
+      "difficulty": 576,
+      "url": "https://atcoder.jp/contests/arc130/tasks/arc130_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6273,11 +6301,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc002_c",
+      "problem_id": "agc002_b",
       "contest_id": "agc002",
-      "title": "C. Knot Puzzle",
-      "difficulty": 1570,
-      "url": "https://atcoder.jp/contests/agc002/tasks/agc002_c",
+      "title": "B. Box and Ball",
+      "difficulty": 981,
+      "url": "https://atcoder.jp/contests/agc002/tasks/agc002_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6327,11 +6355,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc157_c",
+      "problem_id": "abc157_e",
       "contest_id": "abc157",
-      "title": "C. Guess The Number",
-      "difficulty": 456,
-      "url": "https://atcoder.jp/contests/abc157/tasks/abc157_c",
+      "title": "E. Simple String Queries",
+      "difficulty": 1443,
+      "url": "https://atcoder.jp/contests/abc157/tasks/abc157_e",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6354,11 +6382,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc459_d",
-      "contest_id": "abc459",
-      "title": "D. Adjacent Distinct String",
-      "difficulty": 701,
-      "url": "https://atcoder.jp/contests/abc459/tasks/abc459_d",
+      "problem_id": "abc155_c",
+      "contest_id": "abc155",
+      "title": "C. Poll",
+      "difficulty": 236,
+      "url": "https://atcoder.jp/contests/abc155/tasks/abc155_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6381,11 +6409,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc138_b",
-      "contest_id": "arc138",
-      "title": "B. 01 Generation",
-      "difficulty": 934,
-      "url": "https://atcoder.jp/contests/arc138/tasks/arc138_b",
+      "problem_id": "arc187_a",
+      "contest_id": "arc187",
+      "title": "A. Add and Swap",
+      "difficulty": 1349,
+      "url": "https://atcoder.jp/contests/arc187/tasks/arc187_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6435,173 +6463,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc219_a",
-      "contest_id": "arc219",
-      "title": "A. Similarity",
-      "difficulty": 557,
-      "url": "https://atcoder.jp/contests/arc219/tasks/arc219_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc052_b",
-      "contest_id": "arc052",
-      "title": "B. 円錐",
-      "difficulty": 1278,
-      "url": "https://atcoder.jp/contests/arc052/tasks/arc052_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc116_c",
-      "contest_id": "arc116",
-      "title": "C. Multiple Sequences",
-      "difficulty": 1468,
-      "url": "https://atcoder.jp/contests/arc116/tasks/arc116_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc175_e",
-      "contest_id": "abc175",
-      "title": "E. Picking Goods",
-      "difficulty": 1554,
-      "url": "https://atcoder.jp/contests/abc175/tasks/abc175_e",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc050_b",
-      "contest_id": "abc050",
-      "title": "B. Contest with Drinks Easy",
-      "difficulty": 235,
-      "url": "https://atcoder.jp/contests/abc050/tasks/abc050_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc200_c",
-      "contest_id": "abc200",
-      "title": "C. Ringo's Favorite Numbers 2",
-      "difficulty": 208,
-      "url": "https://atcoder.jp/contests/abc200/tasks/abc200_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc073_a",
-      "contest_id": "abc060",
-      "title": "C. Sentou",
-      "difficulty": 512,
-      "url": "https://atcoder.jp/contests/abc060/tasks/arc073_a",
+      "problem_id": "arc119_b",
+      "contest_id": "arc119",
+      "title": "B. Electric Board",
+      "difficulty": 1196,
+      "url": "https://atcoder.jp/contests/arc119/tasks/arc119_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6651,38 +6517,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc185_a",
-      "contest_id": "arc185",
-      "title": "A. mod M Game 2",
-      "difficulty": 1042,
-      "url": "https://atcoder.jp/contests/arc185/tasks/arc185_a",
-      "weights": {
-        "IMP": 11,
-        "DS": 11,
-        "GRP": 7,
-        "DP": 7,
-        "MTH": 34,
-        "INS": 15,
-        "OPT": 15
-      },
-      "tags": [
-        {
-          "param": "MTH",
-          "arrows": "↑↑"
-        },
-        {
-          "param": "INS",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "数学・数え上げとひらめき・考察の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc156_a",
-      "contest_id": "arc156",
-      "title": "A. Non-Adjacent Flip",
-      "difficulty": 510,
-      "url": "https://atcoder.jp/contests/arc156/tasks/arc156_a",
+      "problem_id": "abc484_f",
+      "contest_id": "abc484",
+      "title": "F. Make them monochrome",
+      "difficulty": 1280,
+      "url": "https://atcoder.jp/contests/abc484/tasks/abc484_f",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6705,11 +6544,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc164_d",
-      "contest_id": "abc164",
-      "title": "D. Multiple of 2019",
-      "difficulty": 1232,
-      "url": "https://atcoder.jp/contests/abc164/tasks/abc164_d",
+      "problem_id": "abc181_e",
+      "contest_id": "abc181",
+      "title": "E. Transformable Teacher",
+      "difficulty": 1193,
+      "url": "https://atcoder.jp/contests/abc181/tasks/abc181_e",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6732,11 +6571,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc084_c",
-      "contest_id": "abc084",
-      "title": "C. Special Trains",
-      "difficulty": 908,
-      "url": "https://atcoder.jp/contests/abc084/tasks/abc084_c",
+      "problem_id": "abc050_b",
+      "contest_id": "abc050",
+      "title": "B. Contest with Drinks Easy",
+      "difficulty": 235,
+      "url": "https://atcoder.jp/contests/abc050/tasks/abc050_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6759,11 +6598,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc196_c",
-      "contest_id": "abc196",
-      "title": "C. Doubled",
-      "difficulty": 244,
-      "url": "https://atcoder.jp/contests/abc196/tasks/abc196_c",
+      "problem_id": "abc184_f",
+      "contest_id": "abc184",
+      "title": "F. Programming Contest",
+      "difficulty": 1423,
+      "url": "https://atcoder.jp/contests/abc184/tasks/abc184_f",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6786,11 +6625,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc201_a",
-      "contest_id": "arc201",
-      "title": "A. CatCoder Double Contest",
-      "difficulty": 797,
-      "url": "https://atcoder.jp/contests/arc201/tasks/arc201_a",
+      "problem_id": "arc035_b",
+      "contest_id": "arc035",
+      "title": "B. アットコーダー王国のコンテスト事情",
+      "difficulty": 949,
+      "url": "https://atcoder.jp/contests/arc035/tasks/arc035_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -6813,524 +6652,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc053_b",
-      "contest_id": "arc053",
-      "title": "B. 回文分割",
-      "difficulty": 984,
-      "url": "https://atcoder.jp/contests/arc053/tasks/arc053_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc048_b",
-      "contest_id": "abc048",
-      "title": "B. Between a and b ...",
-      "difficulty": 861,
-      "url": "https://atcoder.jp/contests/abc048/tasks/abc048_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc178_e",
-      "contest_id": "abc178",
-      "title": "E. Dist Max",
-      "difficulty": 1054,
-      "url": "https://atcoder.jp/contests/abc178/tasks/abc178_e",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc070_a",
-      "contest_id": "abc056",
-      "title": "C. Go Home",
-      "difficulty": 731,
-      "url": "https://atcoder.jp/contests/abc056/tasks/arc070_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "agc028_a",
-      "contest_id": "agc028",
-      "title": "A. Two Abbreviations",
-      "difficulty": 645,
-      "url": "https://atcoder.jp/contests/agc028/tasks/agc028_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc174_b",
-      "contest_id": "arc174",
-      "title": "B. Bought Review",
-      "difficulty": 882,
-      "url": "https://atcoder.jp/contests/arc174/tasks/arc174_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc128_a",
-      "contest_id": "arc128",
-      "title": "A. Gold and Silver",
-      "difficulty": 650,
-      "url": "https://atcoder.jp/contests/arc128/tasks/arc128_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc033_2",
-      "contest_id": "arc033",
-      "title": "B. メタ構文変数",
-      "difficulty": 789,
-      "url": "https://atcoder.jp/contests/arc033/tasks/arc033_2",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc469_c",
-      "contest_id": "abc469",
-      "title": "C. Cantrip",
-      "difficulty": 475,
-      "url": "https://atcoder.jp/contests/abc469/tasks/abc469_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc116_c",
-      "contest_id": "abc116",
-      "title": "C. Grand Garden",
-      "difficulty": 542,
-      "url": "https://atcoder.jp/contests/abc116/tasks/abc116_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "agc015_b",
-      "contest_id": "agc015",
-      "title": "B. Evilator",
-      "difficulty": 665,
-      "url": "https://atcoder.jp/contests/agc015/tasks/agc015_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc049_a",
-      "contest_id": "arc049",
-      "title": "A. \"強調\"",
-      "difficulty": 259,
-      "url": "https://atcoder.jp/contests/arc049/tasks/arc049_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc166_d",
-      "contest_id": "abc166",
-      "title": "D. I hate Factorization",
-      "difficulty": 694,
-      "url": "https://atcoder.jp/contests/abc166/tasks/abc166_d",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc483_d",
-      "contest_id": "abc483",
-      "title": "D. Glitchy Robot",
-      "difficulty": 965,
-      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_d",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc109_c",
-      "contest_id": "abc109",
-      "title": "C. Skip",
-      "difficulty": 542,
-      "url": "https://atcoder.jp/contests/abc109/tasks/abc109_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc204_c",
-      "contest_id": "abc204",
-      "title": "C. Tour",
-      "difficulty": 629,
-      "url": "https://atcoder.jp/contests/abc204/tasks/abc204_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc015_2",
-      "contest_id": "arc015",
-      "title": "B. 真冬日？真夏日？",
-      "difficulty": 464,
-      "url": "https://atcoder.jp/contests/arc015/tasks/arc015_2",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc026_b",
-      "contest_id": "abc026",
-      "title": "B. N重丸",
-      "difficulty": 242,
-      "url": "https://atcoder.jp/contests/abc026/tasks/abc026_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc079_b",
-      "contest_id": "abc068",
-      "title": "D. Decrease (Contestant ver.)",
-      "difficulty": 1545,
-      "url": "https://atcoder.jp/contests/abc068/tasks/arc079_b",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc161_f",
-      "contest_id": "abc161",
-      "title": "F. Division or Subtraction",
-      "difficulty": 1528,
-      "url": "https://atcoder.jp/contests/abc161/tasks/abc161_f",
+      "problem_id": "arc051_b",
+      "contest_id": "arc051",
+      "title": "B. 互除法",
+      "difficulty": 1032,
+      "url": "https://atcoder.jp/contests/arc051/tasks/arc051_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7380,11 +6706,11 @@
       "one_line_summary": "グラフ・木とひらめき・考察の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc152_a",
-      "contest_id": "arc152",
-      "title": "A. Seat Occupation",
-      "difficulty": 288,
-      "url": "https://atcoder.jp/contests/arc152/tasks/arc152_a",
+      "problem_id": "abc476_e",
+      "contest_id": "abc476",
+      "title": "E. Min-Max Swap",
+      "difficulty": 964,
+      "url": "https://atcoder.jp/contests/abc476/tasks/abc476_e",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7407,11 +6733,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc115_b",
-      "contest_id": "arc115",
-      "title": "B. Plus Matrix",
-      "difficulty": 629,
-      "url": "https://atcoder.jp/contests/arc115/tasks/arc115_b",
+      "problem_id": "arc002_2",
+      "contest_id": "arc002",
+      "title": "B. 割り切れる日付",
+      "difficulty": 778,
+      "url": "https://atcoder.jp/contests/arc002/tasks/arc002_2",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7434,11 +6760,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc111_a",
-      "contest_id": "arc111",
-      "title": "A. Simple Math 2",
-      "difficulty": 1146,
-      "url": "https://atcoder.jp/contests/arc111/tasks/arc111_a",
+      "problem_id": "abc084_c",
+      "contest_id": "abc084",
+      "title": "C. Special Trains",
+      "difficulty": 908,
+      "url": "https://atcoder.jp/contests/abc084/tasks/abc084_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7461,11 +6787,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc176_e",
-      "contest_id": "abc176",
-      "title": "E. Bomber",
-      "difficulty": 1204,
-      "url": "https://atcoder.jp/contests/abc176/tasks/abc176_e",
+      "problem_id": "abc162_d",
+      "contest_id": "abc162",
+      "title": "D. RGB Triplets",
+      "difficulty": 757,
+      "url": "https://atcoder.jp/contests/abc162/tasks/abc162_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7488,11 +6814,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc172_d",
-      "contest_id": "abc172",
-      "title": "D. Sum of Divisors",
-      "difficulty": 963,
-      "url": "https://atcoder.jp/contests/abc172/tasks/abc172_d",
+      "problem_id": "abc174_d",
+      "contest_id": "abc174",
+      "title": "D. Alter Altar",
+      "difficulty": 486,
+      "url": "https://atcoder.jp/contests/abc174/tasks/abc174_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7515,11 +6841,740 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc137_b",
-      "contest_id": "arc137",
-      "title": "B. Count 1's",
-      "difficulty": 883,
-      "url": "https://atcoder.jp/contests/arc137/tasks/arc137_b",
+      "problem_id": "abc190_f",
+      "contest_id": "abc190",
+      "title": "F. Shift and Inversions",
+      "difficulty": 1321,
+      "url": "https://atcoder.jp/contests/abc190/tasks/abc190_f",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc048_b",
+      "contest_id": "abc048",
+      "title": "B. Between a and b ...",
+      "difficulty": 861,
+      "url": "https://atcoder.jp/contests/abc048/tasks/abc048_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc179_c",
+      "contest_id": "abc179",
+      "title": "C. A x B + C",
+      "difficulty": 283,
+      "url": "https://atcoder.jp/contests/abc179/tasks/abc179_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "agc046_a",
+      "contest_id": "agc046",
+      "title": "A. Takahashikun, The Strider",
+      "difficulty": 272,
+      "url": "https://atcoder.jp/contests/agc046/tasks/agc046_a",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "agc029_b",
+      "contest_id": "agc029",
+      "title": "B. Powers of two",
+      "difficulty": 1566,
+      "url": "https://atcoder.jp/contests/agc029/tasks/agc029_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc175_e",
+      "contest_id": "abc175",
+      "title": "E. Picking Goods",
+      "difficulty": 1554,
+      "url": "https://atcoder.jp/contests/abc175/tasks/abc175_e",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc127_b",
+      "contest_id": "arc127",
+      "title": "B. Ternary Strings",
+      "difficulty": 1594,
+      "url": "https://atcoder.jp/contests/arc127/tasks/arc127_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc225_d",
+      "contest_id": "arc225",
+      "title": "D. Gap Swap (easy)",
+      "difficulty": 1534,
+      "url": "https://atcoder.jp/contests/arc225/tasks/arc225_d",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc469_f",
+      "contest_id": "abc469",
+      "title": "F. GCD Maximum Spanning Tree",
+      "difficulty": 1567,
+      "url": "https://atcoder.jp/contests/abc469/tasks/abc469_f",
+      "weights": {
+        "IMP": 11,
+        "DS": 11,
+        "GRP": 34,
+        "DP": 7,
+        "MTH": 7,
+        "INS": 15,
+        "OPT": 15
+      },
+      "tags": [
+        {
+          "param": "GRP",
+          "arrows": "↑↑"
+        },
+        {
+          "param": "INS",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "グラフ・木とひらめき・考察の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc116_c",
+      "contest_id": "abc116",
+      "title": "C. Grand Garden",
+      "difficulty": 542,
+      "url": "https://atcoder.jp/contests/abc116/tasks/abc116_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "agc046_b",
+      "contest_id": "agc046",
+      "title": "B. Extension",
+      "difficulty": 1588,
+      "url": "https://atcoder.jp/contests/agc046/tasks/agc046_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc048_b",
+      "contest_id": "arc048",
+      "title": "B. AtCoderでじゃんけんを",
+      "difficulty": 1290,
+      "url": "https://atcoder.jp/contests/arc048/tasks/arc048_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc138_b",
+      "contest_id": "arc138",
+      "title": "B. 01 Generation",
+      "difficulty": 934,
+      "url": "https://atcoder.jp/contests/arc138/tasks/arc138_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc483_e",
+      "contest_id": "abc483",
+      "title": "E. Typo Pairs",
+      "difficulty": 1473,
+      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_e",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc109_c",
+      "contest_id": "abc109",
+      "title": "C. Skip",
+      "difficulty": 542,
+      "url": "https://atcoder.jp/contests/abc109/tasks/abc109_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc204_d",
+      "contest_id": "abc204",
+      "title": "D. Cooking",
+      "difficulty": 832,
+      "url": "https://atcoder.jp/contests/abc204/tasks/abc204_d",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc206_c",
+      "contest_id": "arc206",
+      "title": "C. Tree Sequence",
+      "difficulty": 1461,
+      "url": "https://atcoder.jp/contests/arc206/tasks/arc206_c",
+      "weights": {
+        "IMP": 11,
+        "DS": 11,
+        "GRP": 34,
+        "DP": 7,
+        "MTH": 7,
+        "INS": 15,
+        "OPT": 15
+      },
+      "tags": [
+        {
+          "param": "GRP",
+          "arrows": "↑↑"
+        },
+        {
+          "param": "INS",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "グラフ・木とひらめき・考察の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc016_2",
+      "contest_id": "arc016",
+      "title": "B. 音楽ゲーム",
+      "difficulty": 540,
+      "url": "https://atcoder.jp/contests/arc016/tasks/arc016_2",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc026_b",
+      "contest_id": "abc026",
+      "title": "B. N重丸",
+      "difficulty": 242,
+      "url": "https://atcoder.jp/contests/abc026/tasks/abc026_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc187_c",
+      "contest_id": "abc187",
+      "title": "C. 1-SAT",
+      "difficulty": 207,
+      "url": "https://atcoder.jp/contests/abc187/tasks/abc187_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc163_c",
+      "contest_id": "abc163",
+      "title": "C. management",
+      "difficulty": 201,
+      "url": "https://atcoder.jp/contests/abc163/tasks/abc163_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc166_d",
+      "contest_id": "abc166",
+      "title": "D. I hate Factorization",
+      "difficulty": 694,
+      "url": "https://atcoder.jp/contests/abc166/tasks/abc166_d",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc151_b",
+      "contest_id": "arc151",
+      "title": "B. A < AP",
+      "difficulty": 1333,
+      "url": "https://atcoder.jp/contests/arc151/tasks/arc151_b",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc447_d",
+      "contest_id": "abc447",
+      "title": "D. Take ABC 2",
+      "difficulty": 430,
+      "url": "https://atcoder.jp/contests/abc447/tasks/abc447_d",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc182_d",
+      "contest_id": "abc182",
+      "title": "D. Wandering",
+      "difficulty": 701,
+      "url": "https://atcoder.jp/contests/abc182/tasks/abc182_d",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc177_c",
+      "contest_id": "abc177",
+      "title": "C. Sum of product of pairs",
+      "difficulty": 386,
+      "url": "https://atcoder.jp/contests/abc177/tasks/abc177_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc173_c",
+      "contest_id": "abc173",
+      "title": "C. H and V",
+      "difficulty": 653,
+      "url": "https://atcoder.jp/contests/abc173/tasks/abc173_c",
+      "weights": {
+        "IMP": 15,
+        "DS": 15,
+        "GRP": 10,
+        "DP": 10,
+        "MTH": 10,
+        "INS": 20,
+        "OPT": 20
+      },
+      "tags": [
+        {
+          "param": "INS",
+          "arrows": "↑"
+        },
+        {
+          "param": "OPT",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "arc118_a",
+      "contest_id": "arc118",
+      "title": "A. Tax Included Price",
+      "difficulty": 418,
+      "url": "https://atcoder.jp/contests/arc118/tasks/arc118_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7569,11 +7624,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc027_b",
-      "contest_id": "abc027",
-      "title": "B. 島と橋",
-      "difficulty": 855,
-      "url": "https://atcoder.jp/contests/abc027/tasks/abc027_b",
+      "problem_id": "arc079_a",
+      "contest_id": "abc068",
+      "title": "C. Cat Snuke and a Voyage",
+      "difficulty": 609,
+      "url": "https://atcoder.jp/contests/abc068/tasks/arc079_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7596,11 +7651,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc032_b",
-      "contest_id": "agc032",
-      "title": "B. Balanced Neighbors",
-      "difficulty": 1259,
-      "url": "https://atcoder.jp/contests/agc032/tasks/agc032_b",
+      "problem_id": "arc225_b",
+      "contest_id": "arc225",
+      "title": "B. Independent Nim",
+      "difficulty": 1112,
+      "url": "https://atcoder.jp/contests/arc225/tasks/arc225_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7677,11 +7732,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc127_a",
-      "contest_id": "arc127",
-      "title": "A. Leading 1s",
-      "difficulty": 808,
-      "url": "https://atcoder.jp/contests/arc127/tasks/arc127_a",
+      "problem_id": "arc200_b",
+      "contest_id": "arc200",
+      "title": "B. LCM",
+      "difficulty": 1543,
+      "url": "https://atcoder.jp/contests/arc200/tasks/arc200_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7731,11 +7786,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc002_a",
-      "contest_id": "agc002",
-      "title": "A. Range Product",
-      "difficulty": 225,
-      "url": "https://atcoder.jp/contests/agc002/tasks/agc002_a",
+      "problem_id": "arc162_a",
+      "contest_id": "arc162",
+      "title": "A. Ekiden Race",
+      "difficulty": 446,
+      "url": "https://atcoder.jp/contests/arc162/tasks/arc162_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7758,11 +7813,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc198_e",
-      "contest_id": "abc198",
-      "title": "E. Unique Color",
-      "difficulty": 1161,
-      "url": "https://atcoder.jp/contests/abc198/tasks/abc198_e",
+      "problem_id": "arc163_a",
+      "contest_id": "arc163",
+      "title": "A. Divide String",
+      "difficulty": 374,
+      "url": "https://atcoder.jp/contests/arc163/tasks/arc163_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7785,11 +7840,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc071_a",
-      "contest_id": "abc058",
-      "title": "C. Dubious Document",
-      "difficulty": 680,
-      "url": "https://atcoder.jp/contests/abc058/tasks/arc071_a",
+      "problem_id": "agc036_a",
+      "contest_id": "agc036",
+      "title": "A. Triangle",
+      "difficulty": 939,
+      "url": "https://atcoder.jp/contests/agc036/tasks/agc036_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7812,11 +7867,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc034_a",
+      "problem_id": "agc034_b",
       "contest_id": "agc034",
-      "title": "A. Kenken Race",
-      "difficulty": 662,
-      "url": "https://atcoder.jp/contests/agc034/tasks/agc034_a",
+      "title": "B. ABC",
+      "difficulty": 1101,
+      "url": "https://atcoder.jp/contests/agc034/tasks/agc034_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7866,11 +7921,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc484_f",
-      "contest_id": "abc484",
-      "title": "F. Make them monochrome",
-      "difficulty": 1280,
-      "url": "https://atcoder.jp/contests/abc484/tasks/abc484_f",
+      "problem_id": "abc486_d",
+      "contest_id": "abc486",
+      "title": "D. Monsters",
+      "difficulty": 676,
+      "url": "https://atcoder.jp/contests/abc486/tasks/abc486_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7947,11 +8002,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc202_d",
-      "contest_id": "abc202",
-      "title": "D. aab aba baa",
-      "difficulty": 966,
-      "url": "https://atcoder.jp/contests/abc202/tasks/abc202_d",
+      "problem_id": "abc204_c",
+      "contest_id": "abc204",
+      "title": "C. Tour",
+      "difficulty": 629,
+      "url": "https://atcoder.jp/contests/abc204/tasks/abc204_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -7974,11 +8029,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc176_d",
+      "problem_id": "abc176_e",
       "contest_id": "abc176",
-      "title": "D. Wizard in Maze",
-      "difficulty": 1248,
-      "url": "https://atcoder.jp/contests/abc176/tasks/abc176_d",
+      "title": "E. Bomber",
+      "difficulty": 1204,
+      "url": "https://atcoder.jp/contests/abc176/tasks/abc176_e",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8082,11 +8137,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc210_c",
-      "contest_id": "abc210",
-      "title": "C. Colorful Candies",
-      "difficulty": 359,
-      "url": "https://atcoder.jp/contests/abc210/tasks/abc210_c",
+      "problem_id": "abc027_b",
+      "contest_id": "abc027",
+      "title": "B. 島と橋",
+      "difficulty": 855,
+      "url": "https://atcoder.jp/contests/abc027/tasks/abc027_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8109,38 +8164,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc082_a",
-      "contest_id": "abc072",
-      "title": "C. Together",
-      "difficulty": 407,
-      "url": "https://atcoder.jp/contests/abc072/tasks/arc082_a",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "arc006_1",
+      "problem_id": "arc006_2",
       "contest_id": "arc006",
-      "title": "A. 宝くじ",
-      "difficulty": 202,
-      "url": "https://atcoder.jp/contests/arc006/tasks/arc006_1",
+      "title": "B. あみだくじ",
+      "difficulty": 814,
+      "url": "https://atcoder.jp/contests/arc006/tasks/arc006_2",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8163,11 +8191,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc145_b",
-      "contest_id": "arc145",
-      "title": "B. AB Game",
-      "difficulty": 767,
-      "url": "https://atcoder.jp/contests/arc145/tasks/arc145_b",
+      "problem_id": "agc060_a",
+      "contest_id": "agc060",
+      "title": "A. No Majority",
+      "difficulty": 1345,
+      "url": "https://atcoder.jp/contests/agc060/tasks/agc060_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8190,11 +8218,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc094_a",
-      "contest_id": "abc093",
-      "title": "C. Same Integers",
-      "difficulty": 312,
-      "url": "https://atcoder.jp/contests/abc093/tasks/arc094_a",
+      "problem_id": "arc119_c",
+      "contest_id": "arc119",
+      "title": "C. ARC Wrecker 2",
+      "difficulty": 1354,
+      "url": "https://atcoder.jp/contests/arc119/tasks/arc119_c",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8217,11 +8245,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc036_b",
-      "contest_id": "arc036",
-      "title": "B. 山のデータ",
-      "difficulty": 1112,
-      "url": "https://atcoder.jp/contests/arc036/tasks/arc036_b",
+      "problem_id": "abc191_e",
+      "contest_id": "abc191",
+      "title": "E. Come Back Quickly",
+      "difficulty": 1323,
+      "url": "https://atcoder.jp/contests/abc191/tasks/abc191_e",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8244,11 +8272,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc202_c",
-      "contest_id": "abc202",
-      "title": "C. Made Up",
-      "difficulty": 204,
-      "url": "https://atcoder.jp/contests/abc202/tasks/abc202_c",
+      "problem_id": "arc099_a",
+      "contest_id": "abc101",
+      "title": "C. Minimization",
+      "difficulty": 579,
+      "url": "https://atcoder.jp/contests/abc101/tasks/arc099_a",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8298,11 +8326,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc006_b",
-      "contest_id": "agc006",
-      "title": "B. Median Pyramid Easy",
-      "difficulty": 1600,
-      "url": "https://atcoder.jp/contests/agc006/tasks/agc006_b",
+      "problem_id": "agc024_b",
+      "contest_id": "agc024",
+      "title": "B. Backfront",
+      "difficulty": 1259,
+      "url": "https://atcoder.jp/contests/agc024/tasks/agc024_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8325,11 +8353,38 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "arc108_b",
-      "contest_id": "arc108",
-      "title": "B. Abbreviate Fox",
-      "difficulty": 681,
-      "url": "https://atcoder.jp/contests/arc108/tasks/arc108_b",
+      "problem_id": "abc416_d",
+      "contest_id": "abc416",
+      "title": "D. Match, Mod, Minimize 2",
+      "difficulty": 682,
+      "url": "https://atcoder.jp/contests/abc416/tasks/abc416_d",
+      "weights": {
+        "IMP": 11,
+        "DS": 11,
+        "GRP": 7,
+        "DP": 7,
+        "MTH": 34,
+        "INS": 15,
+        "OPT": 15
+      },
+      "tags": [
+        {
+          "param": "MTH",
+          "arrows": "↑↑"
+        },
+        {
+          "param": "INS",
+          "arrows": "↑"
+        }
+      ],
+      "one_line_summary": "数学・数え上げとひらめき・考察の総合力が試されるステップアップ良問！"
+    },
+    {
+      "problem_id": "abc483_d",
+      "contest_id": "abc483",
+      "title": "D. Glitchy Robot",
+      "difficulty": 965,
+      "url": "https://atcoder.jp/contests/abc483/tasks/abc483_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8352,11 +8407,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "agc023_b",
-      "contest_id": "agc023",
-      "title": "B. Find Symmetries",
-      "difficulty": 1434,
-      "url": "https://atcoder.jp/contests/agc023/tasks/agc023_b",
+      "problem_id": "abc202_d",
+      "contest_id": "abc202",
+      "title": "D. aab aba baa",
+      "difficulty": 966,
+      "url": "https://atcoder.jp/contests/abc202/tasks/abc202_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8379,38 +8434,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc187_c",
-      "contest_id": "abc187",
-      "title": "C. 1-SAT",
-      "difficulty": 207,
-      "url": "https://atcoder.jp/contests/abc187/tasks/abc187_c",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc178_c",
-      "contest_id": "abc178",
-      "title": "C. Ubiquity",
-      "difficulty": 653,
-      "url": "https://atcoder.jp/contests/abc178/tasks/abc178_c",
+      "problem_id": "arc113_b",
+      "contest_id": "arc113",
+      "title": "B. A^B^C",
+      "difficulty": 573,
+      "url": "https://atcoder.jp/contests/arc113/tasks/arc113_b",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8487,38 +8515,11 @@
       "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
     },
     {
-      "problem_id": "abc173_d",
-      "contest_id": "abc173",
-      "title": "D. Chat in a Circle",
-      "difficulty": 720,
-      "url": "https://atcoder.jp/contests/abc173/tasks/abc173_d",
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
-          "arrows": "↑"
-        }
-      ],
-      "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！"
-    },
-    {
-      "problem_id": "abc130_c",
-      "contest_id": "abc130",
-      "title": "C. Rectangle Cutting",
-      "difficulty": 626,
-      "url": "https://atcoder.jp/contests/abc130/tasks/abc130_c",
+      "problem_id": "abc183_d",
+      "contest_id": "abc183",
+      "title": "D. Water Heater",
+      "difficulty": 662,
+      "url": "https://atcoder.jp/contests/abc183/tasks/abc183_d",
       "weights": {
         "IMP": 15,
         "DS": 15,
@@ -8597,10 +8598,37 @@
       ]
     },
     {
+      "problem_id": "abc388_a",
+      "contest_id": "adt_easy_20261118_1",
+      "title": "A. ?UPC",
+      "difficulty": 8,
+      "epoch_second": 1795873092,
+      "analyzed": true,
+      "weights": {
+        "IMP": 32,
+        "DS": 12,
+        "GRP": 8,
+        "DP": 8,
+        "MTH": 8,
+        "INS": 16,
+        "OPT": 16
+      },
+      "tags": [
+        {
+          "param": "IMP",
+          "arrows": "↑↑"
+        },
+        {
+          "param": "INS",
+          "arrows": "↑"
+        }
+      ]
+    },
+    {
       "problem_id": "abc486_c",
       "contest_id": "abc486",
       "title": "C. Skip Lighting",
-      "difficulty": 400,
+      "difficulty": 214,
       "epoch_second": 1795867959,
       "analyzed": true,
       "weights": {
@@ -8627,7 +8655,7 @@
       "problem_id": "abc486_b",
       "contest_id": "abc486",
       "title": "B. Player Substitution",
-      "difficulty": 400,
+      "difficulty": 51,
       "epoch_second": 1795867501,
       "analyzed": true,
       "weights": {
@@ -8654,7 +8682,7 @@
       "problem_id": "abc486_a",
       "contest_id": "abc486",
       "title": "A. Phonetic Alphabet ",
-      "difficulty": 400,
+      "difficulty": 21,
       "epoch_second": 1795867301,
       "analyzed": true,
       "weights": {
@@ -13887,33 +13915,6 @@
         },
         {
           "param": "OPT",
-          "arrows": "↑"
-        }
-      ]
-    },
-    {
-      "problem_id": "abc431_b",
-      "contest_id": "adt_medium_20260120_3",
-      "title": "D. Robot Weight",
-      "difficulty": 36,
-      "epoch_second": 1762603874,
-      "analyzed": true,
-      "weights": {
-        "IMP": 12,
-        "DS": 34,
-        "GRP": 8,
-        "DP": 8,
-        "MTH": 8,
-        "INS": 15,
-        "OPT": 15
-      },
-      "tags": [
-        {
-          "param": "DS",
-          "arrows": "↑↑"
-        },
-        {
-          "param": "INS",
           "arrows": "↑"
         }
       ]

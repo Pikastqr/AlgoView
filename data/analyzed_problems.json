@@ -11475,5 +11475,32 @@
     ],
     "one_line_summary": "実装・構築とひらめき・考察の総合力が試されるステップアップ良問！",
     "analyzed_at": "2026-11-28T15:59:38.761360+00:00"
+  },
+  "abc388_a": {
+    "problem_id": "abc388_a",
+    "title": "A. ?UPC",
+    "contest_id": "adt_easy_20261118_1",
+    "difficulty": 8,
+    "weights": {
+      "IMP": 32,
+      "DS": 12,
+      "GRP": 8,
+      "DP": 8,
+      "MTH": 8,
+      "INS": 16,
+      "OPT": 16
+    },
+    "tags": [
+      {
+        "param": "IMP",
+        "arrows": "↑↑"
+      },
+      {
+        "param": "INS",
+        "arrows": "↑"
+      }
+    ],
+    "one_line_summary": "実装・構築とひらめき・考察の総合力が試されるステップアップ良問！",
+    "analyzed_at": "2026-11-29T03:31:37.590866+00:00"
   }
 }
