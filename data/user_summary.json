@@ -2,10 +2,10 @@
   "user_id": "Pikapurin",
   "user_rating": 793,
   "profile_url": "https://atcoder.jp/users/Pikapurin",
-  "updated_at": "2026-12-03T17:04:05.371746+00:00",
-  "total_ac_count": 358,
-  "analyzed_ac_count": 358,
-  "latest_submission_epoch": 1796286295,
+  "updated_at": "2026-12-04T11:28:02.680223+00:00",
+  "total_ac_count": 359,
+  "analyzed_ac_count": 359,
+  "latest_submission_epoch": 1796364693,
   "all_ac_ids": [
     "APG4bPython_a",
     "APG4bPython_cu",
@@ -359,6 +359,7 @@
     "dp_c",
     "dp_d",
     "dp_e",
+    "dp_f",
     "typical90_a",
     "typical90_b",
     "typical90_c",
@@ -366,17 +367,17 @@
     "typical90_f",
     "typical90_j"
   ],
-  "recent_trend_badge": "直近トレンド：実装・構築（IMP）・動的計画法（DP）",
+  "recent_trend_badge": "直近トレンド：実装・構築（IMP）・データ構造（DS）",
   "focus_parameters": [
     "IMP",
-    "DP"
+    "DS"
   ],
   "weekly_stats": {
-    "this_week_ac": 0,
-    "this_week_points": 0,
+    "this_week_ac": 1,
+    "this_week_points": 400,
     "last_week_points": 357,
-    "points_diff_vs_last_week": -357,
-    "streak_days": 0,
+    "points_diff_vs_last_week": 43,
+    "streak_days": 1,
     "weekly_history": [
       {
         "week_label": "9/28〜",
@@ -435,8 +436,8 @@
       {
         "week_label": "11/30〜",
         "start_date": "2026-11-30",
-        "ac_count": 0,
-        "points": 0
+        "ac_count": 1,
+        "points": 400
       }
     ]
   },
@@ -8544,6 +8545,33 @@
   ],
   "ac_problems": [
     {
+      "problem_id": "dp_f",
+      "contest_id": "dp",
+      "title": "F. LCS",
+      "difficulty": 400,
+      "epoch_second": 1796364693,
+      "analyzed": true,
+      "weights": {
+        "IMP": 21,
+        "DS": 23,
+        "GRP": 24,
+        "DP": 5,
+        "MTH": 5,
+        "INS": 11,
+        "OPT": 11
+      },
+      "tags": [
+        {
+          "param": "GRP",
+          "arrows": "↑"
+        },
+        {
+          "param": "DS",
+          "arrows": "↑"
+        }
+      ]
+    },
+    {
       "problem_id": "abc386_a",
       "contest_id": "adt_easy_20261118_2",
       "title": "A. Full House 2",
@@ -12868,7 +12896,7 @@
     },
     {
       "problem_id": "abc420_a",
-      "contest_id": "adt_easy_20251104_1",
+      "contest_id": "adt_easy_20261204_2",
       "title": "B. What month is it?",
       "difficulty": 10,
       "epoch_second": 1769392210,
@@ -13888,33 +13916,6 @@
         },
         {
           "param": "INS",
-          "arrows": "↑"
-        }
-      ]
-    },
-    {
-      "problem_id": "abc431_c",
-      "contest_id": "adt_all_20260226_2",
-      "title": "F. Robot Factory",
-      "difficulty": 172,
-      "epoch_second": 1762604941,
-      "analyzed": true,
-      "weights": {
-        "IMP": 15,
-        "DS": 15,
-        "GRP": 10,
-        "DP": 10,
-        "MTH": 10,
-        "INS": 20,
-        "OPT": 20
-      },
-      "tags": [
-        {
-          "param": "INS",
-          "arrows": "↑"
-        },
-        {
-          "param": "OPT",
           "arrows": "↑"
         }
       ]
