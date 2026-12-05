@@ -11529,5 +11529,59 @@
     ],
     "one_line_summary": "データ構造とグラフ・木の総合力が試されるステップアップ良問！",
     "analyzed_at": "2026-12-04T11:27:59.562866+00:00"
+  },
+  "abc487_b": {
+    "problem_id": "abc487_b",
+    "title": "B. D/vided by 2",
+    "contest_id": "abc487",
+    "difficulty": 117,
+    "weights": {
+      "IMP": 12,
+      "DS": 12,
+      "GRP": 8,
+      "DP": 28,
+      "MTH": 8,
+      "INS": 16,
+      "OPT": 16
+    },
+    "tags": [
+      {
+        "param": "DP",
+        "arrows": "↑"
+      },
+      {
+        "param": "INS",
+        "arrows": "↑"
+      }
+    ],
+    "one_line_summary": "動的計画法とひらめき・考察の総合力が試されるステップアップ良問！",
+    "analyzed_at": "2026-12-05T16:09:50.158668+00:00"
+  },
+  "abc487_a": {
+    "problem_id": "abc487_a",
+    "title": "A. Inch",
+    "contest_id": "abc487",
+    "difficulty": 21,
+    "weights": {
+      "IMP": 15,
+      "DS": 15,
+      "GRP": 10,
+      "DP": 10,
+      "MTH": 10,
+      "INS": 20,
+      "OPT": 20
+    },
+    "tags": [
+      {
+        "param": "INS",
+        "arrows": "↑"
+      },
+      {
+        "param": "OPT",
+        "arrows": "↑"
+      }
+    ],
+    "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！",
+    "analyzed_at": "2026-12-05T16:09:50.158707+00:00"
   }
 }
