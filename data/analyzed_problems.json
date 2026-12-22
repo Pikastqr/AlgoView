@@ -11583,5 +11583,32 @@
     ],
     "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！",
     "analyzed_at": "2026-12-05T16:09:50.158707+00:00"
+  },
+  "abc489_a": {
+    "problem_id": "abc489_a",
+    "title": "A. Advent Calendar",
+    "contest_id": "abc489",
+    "difficulty": 16,
+    "weights": {
+      "IMP": 15,
+      "DS": 15,
+      "GRP": 10,
+      "DP": 10,
+      "MTH": 10,
+      "INS": 20,
+      "OPT": 20
+    },
+    "tags": [
+      {
+        "param": "INS",
+        "arrows": "↑"
+      },
+      {
+        "param": "OPT",
+        "arrows": "↑"
+      }
+    ],
+    "one_line_summary": "ひらめき・考察と探索・高速化の総合力が試されるステップアップ良問！",
+    "analyzed_at": "2026-12-22T14:50:40.874228+00:00"
   }
 }
